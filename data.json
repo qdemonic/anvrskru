@@ -1,24 +1,24 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-11-29T01:00:57.705798+03:00",
-  "updated_at_human": "29.11.2026 в 01:00:57 (МСК)",
+  "updated_at_iso": "2026-11-29T01:30:58.274551+03:00",
+  "updated_at_human": "29.11.2026 в 01:30:58 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "storm",
-    "title": "Порывы норд-оста достигают 28.0 м/с. Действует предупреждение о сильном ветре.",
+    "title": "Порывы норд-оста достигают 28.1 м/с. Действует предупреждение о сильном ветре.",
     "source_name": "МКУ «Безопасный город» / ЕДДС",
     "source_url": "https://vk.ru/bgnvr",
     "level": "danger"
   },
   "weather": {
-    "temperature": -0.1,
+    "temperature": -0.2,
     "apparent_temperature": -9.3,
     "humidity": 86,
     "pressure_hpa": 1022,
-    "wind_speed": 12.8,
-    "wind_gusts": 28.0,
-    "wind_direction": 43,
+    "wind_speed": 12.7,
+    "wind_gusts": 28.1,
+    "wind_direction": 44,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Высокий (Шторм)",
     "hourly": [
@@ -105,13 +105,13 @@
       "wind_gusts_max": 31.1,
       "condition_desc": "Снег",
       "condition_icon": "🌨️",
-      "precip_prob": 55
+      "precip_prob": 53
     }
   },
   "marine": {
     "water_temp": 13.9,
-    "wave_height_m": 1.12,
-    "wave_period_s": 3.7,
+    "wave_height_m": 1.14,
+    "wave_period_s": 3.8,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -326,7 +326,7 @@
       "status_code": "danger",
       "temp_water": "+13.9°C",
       "waves": "1.1 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 12.8 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 12.7 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -430,7 +430,7 @@
       "status_code": "danger",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 28.0 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы норд-оста на горном перевале достигают 28.1 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
       "source_url": "https://admnvrsk.ru"
     },
     {
