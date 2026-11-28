@@ -1,24 +1,24 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-11-28T18:30:51.195114+03:00",
-  "updated_at_human": "28.11.2026 в 18:30:51 (МСК)",
+  "updated_at_iso": "2026-11-28T19:00:59.247012+03:00",
+  "updated_at_human": "28.11.2026 в 19:00:59 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "storm",
-    "title": "Порывы норд-оста достигают 25.6 м/с. Действует предупреждение о сильном ветре.",
+    "title": "Порывы норд-оста достигают 26.2 м/с. Действует предупреждение о сильном ветре.",
     "source_name": "МКУ «Безопасный город» / ЕДДС",
     "source_url": "https://vk.ru/bgnvr",
     "level": "danger"
   },
   "weather": {
-    "temperature": 1.9,
-    "apparent_temperature": -6.7,
-    "humidity": 86,
+    "temperature": 1.6,
+    "apparent_temperature": -7.1,
+    "humidity": 85,
     "pressure_hpa": 1022,
-    "wind_speed": 12.2,
-    "wind_gusts": 25.6,
-    "wind_direction": 42,
+    "wind_speed": 12.5,
+    "wind_gusts": 26.2,
+    "wind_direction": 43,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Высокий (Шторм)",
     "hourly": [
@@ -101,8 +101,8 @@
       "temp_min": -1,
       "temp_max_str": "0°",
       "temp_min_str": "-1°C",
-      "wind_max": 15.9,
-      "wind_gusts_max": 32.5,
+      "wind_max": 14.9,
+      "wind_gusts_max": 31.7,
       "condition_desc": "Снег",
       "condition_icon": "🌨️",
       "precip_prob": 23
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 14.1,
-    "wave_height_m": 0.88,
+    "wave_height_m": 0.9,
     "wave_period_s": 3.4,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
@@ -354,7 +354,7 @@
       "status_code": "danger",
       "temp_water": "+14.1°C",
       "waves": "0.9 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 12.2 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 12.5 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -471,7 +471,7 @@
       "status_code": "danger",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 25.6 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы норд-оста на горном перевале достигают 26.2 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
       "source_url": "https://admnvrsk.ru"
     },
     {
