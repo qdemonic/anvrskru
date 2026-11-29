@@ -1,32 +1,117 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-11-30T01:30:52.517355+03:00",
-  "updated_at_human": "30.11.2026 в 01:30:52 (МСК)",
+  "updated_at_iso": "2026-11-30T02:01:06.349175+03:00",
+  "updated_at_human": "30.11.2026 в 02:01:06 (МСК)",
   "active_alert": {
     "is_active": true,
-    "type": "emergency",
-    "title": "Специалисты филиала #РоссетиЮг – #Кубаньэнерго ведут усиленный контроль за работой энергообъектов в связи с непогодой",
-    "source_name": "МЦУ Новороссийск",
-    "source_url": "https://t.me/mtsunvrsk/47298",
-    "level": "warning"
+    "type": "storm",
+    "title": "Порывы норд-оста достигают 30.4 м/с. Действует предупреждение о сильном ветре.",
+    "source_name": "МКУ «Безопасный город» / ЕДДС",
+    "source_url": "https://vk.ru/bgnvr",
+    "level": "danger"
   },
   "weather": {
-    "temperature": 14.5,
-    "apparent_temperature": 11.8,
-    "humidity": 62,
-    "pressure_hpa": 1018,
-    "wind_speed": 16.0,
-    "wind_gusts": 22.0,
-    "wind_direction": 45,
+    "temperature": -1.9,
+    "apparent_temperature": -11.4,
+    "humidity": 79,
+    "pressure_hpa": 1024,
+    "wind_speed": 12.9,
+    "wind_gusts": 30.4,
+    "wind_direction": 41,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
-    "bora_risk": "Умеренный",
-    "hourly": []
+    "bora_risk": "Высокий (Шторм)",
+    "hourly": [
+      {
+        "time": "00:00",
+        "wind": 12.8,
+        "gust": 30.8,
+        "temp": -1.9
+      },
+      {
+        "time": "01:00",
+        "wind": 12.8,
+        "gust": 30.3,
+        "temp": -1.9
+      },
+      {
+        "time": "02:00",
+        "wind": 12.9,
+        "gust": 30.4,
+        "temp": -1.9
+      },
+      {
+        "time": "03:00",
+        "wind": 12.9,
+        "gust": 30.5,
+        "temp": -1.9
+      },
+      {
+        "time": "04:00",
+        "wind": 12.8,
+        "gust": 30.6,
+        "temp": -1.9
+      },
+      {
+        "time": "05:00",
+        "wind": 12.7,
+        "gust": 30.3,
+        "temp": -1.9
+      },
+      {
+        "time": "06:00",
+        "wind": 12.6,
+        "gust": 29.8,
+        "temp": -2.0
+      },
+      {
+        "time": "07:00",
+        "wind": 12.6,
+        "gust": 29.6,
+        "temp": -2.1
+      },
+      {
+        "time": "08:00",
+        "wind": 12.7,
+        "gust": 29.8,
+        "temp": -2.1
+      },
+      {
+        "time": "09:00",
+        "wind": 12.8,
+        "gust": 30.3,
+        "temp": -2.0
+      },
+      {
+        "time": "10:00",
+        "wind": 12.8,
+        "gust": 30.5,
+        "temp": -1.9
+      },
+      {
+        "time": "11:00",
+        "wind": 12.8,
+        "gust": 30.3,
+        "temp": -1.7
+      }
+    ],
+    "tomorrow": {
+      "date": "2026-12-01",
+      "temp_max": -2,
+      "temp_min": -5,
+      "temp_max_str": "-2°",
+      "temp_min_str": "-5°C",
+      "wind_max": 12.4,
+      "wind_gusts_max": 29.4,
+      "condition_desc": "Малооблачно",
+      "condition_icon": "🌤️",
+      "precip_prob": 13
+    }
   },
   "marine": {
     "water_temp": 13.2,
     "wave_height_m": 1.42,
-    "wave_period_s": 4.1,
+    "wave_period_s": 4.0,
     "wave_points": "4 балла (Штормовое)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -269,7 +354,7 @@
       "status_code": "danger",
       "temp_water": "+13.2°C",
       "waves": "1.4 м (4 балла (Штормовое))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 16.0 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 12.9 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -386,7 +471,7 @@
       "status_code": "danger",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 22.0 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы норд-оста на горном перевале достигают 30.4 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
       "source_url": "https://admnvrsk.ru"
     },
     {
