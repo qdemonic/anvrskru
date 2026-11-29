@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-11-29T07:30:57.504718+03:00",
-  "updated_at_human": "29.11.2026 в 07:30:57 (МСК)",
+  "updated_at_iso": "2026-11-29T08:00:58.771279+03:00",
+  "updated_at_human": "29.11.2026 в 08:00:58 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "storm",
@@ -13,10 +13,10 @@
   },
   "weather": {
     "temperature": -1.1,
-    "apparent_temperature": -10.3,
-    "humidity": 84,
+    "apparent_temperature": -10.6,
+    "humidity": 83,
     "pressure_hpa": 1022,
-    "wind_speed": 12.7,
+    "wind_speed": 13.1,
     "wind_gusts": 29.4,
     "wind_direction": 44,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
@@ -354,7 +354,7 @@
       "status_code": "danger",
       "temp_water": "+13.8°C",
       "waves": "1.3 м (4 балла (Штормовое))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 12.7 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 13.1 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -480,11 +480,11 @@
       "lon": 37.83,
       "title": "Сухумское шоссе (Шесхарис)",
       "category": "traffic",
-      "status": "Движение свободное",
-      "status_code": "ok",
+      "status": "Плотный трафик (6 баллов)",
+      "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Сухумское шоссе свободно. Подъезды к грузовым терминалам порта и цемзаводам без заторов.",
+      "desc": "Очередь грузового транспорта на терминалы Шесхарис и причалы НМТП. Движение в сторону Кабардинки замедлено.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
     {
