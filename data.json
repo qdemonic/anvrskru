@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-11-29T19:30:49.692996+03:00",
-  "updated_at_human": "29.11.2026 в 19:30:49 (МСК)",
+  "updated_at_iso": "2026-11-29T20:00:58.333818+03:00",
+  "updated_at_human": "29.11.2026 в 20:00:58 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "storm",
@@ -12,13 +12,13 @@
     "level": "danger"
   },
   "weather": {
-    "temperature": -1.6,
-    "apparent_temperature": -11.5,
+    "temperature": -1.8,
+    "apparent_temperature": -11.8,
     "humidity": 79,
     "pressure_hpa": 1023,
     "wind_speed": 13.7,
     "wind_gusts": 32.0,
-    "wind_direction": 41,
+    "wind_direction": 42,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Высокий (Шторм)",
     "hourly": [
@@ -98,11 +98,11 @@
     "tomorrow": {
       "date": "2026-11-30",
       "temp_max": -1,
-      "temp_min": -2,
+      "temp_min": -3,
       "temp_max_str": "-1°",
-      "temp_min_str": "-2°C",
-      "wind_max": 13.4,
-      "wind_gusts_max": 31.0,
+      "temp_min_str": "-3°C",
+      "wind_max": 13.3,
+      "wind_gusts_max": 30.7,
       "condition_desc": "Снег",
       "condition_icon": "🌨️",
       "precip_prob": 65
@@ -231,6 +231,20 @@
   ],
   "news": [
     {
+      "id": "vk_bgnvr_22522",
+      "title": "Отключение энергоснабжения ст. Натухаевская ул: Красного Октября, Садовая, Калинина.",
+      "text": "Отключение энергоснабжения ст. Натухаевская ул: Красного Октября, Садовая, Калинина.",
+      "full_text": "Отключение энергоснабжения ст. Натухаевская ул: Красного Октября, Садовая, Калинина.",
+      "source_name": "Безопасный город / ЕДДС",
+      "channel_handle": "@bgnvr (ВКонтакте)",
+      "source_url": "https://vk.com/wall-116114113_22522",
+      "channel_url": "https://vk.com/bgnvr",
+      "time_iso": "2026-11-29T19:55:43+03:00",
+      "timestamp": 1795971343,
+      "time_display": "29.11 в 19:55",
+      "category": "utilities"
+    },
+    {
       "id": "mtsunvrsk_47292",
       "title": "📌Информируем Вас о плановых работах на 30.11.2026",
       "text": "📌Информируем Вас о плановых работах на 30.11.2026 При аварийном отключении Вы можете обратиться: на Горячую линию МЦУ по телефону 8-8617-64-64-05, с понедельника по пятницу с 9:00 до 18:00 круглосуточно в Безопасный город по телефону 8-8617-76-72-76 #плановыеработы",
@@ -299,20 +313,6 @@
       "timestamp": 1795956128,
       "time_display": "29.11 в 15:42",
       "category": "city"
-    },
-    {
-      "id": "vk_bgnvr_22507",
-      "title": "Отключение энергоснабжения ст. Раевская, ул. Щорса, Островского.",
-      "text": "Отключение энергоснабжения ст. Раевская, ул. Щорса, Островского.",
-      "full_text": "Отключение энергоснабжения ст. Раевская, ул. Щорса, Островского.",
-      "source_name": "Безопасный город / ЕДДС",
-      "channel_handle": "@bgnvr (ВКонтакте)",
-      "source_url": "https://vk.com/wall-116114113_22507",
-      "channel_url": "https://vk.com/bgnvr",
-      "time_iso": "2026-11-29T15:15:16+03:00",
-      "timestamp": 1795954516,
-      "time_display": "29.11 в 15:15",
-      "category": "utilities"
     },
     {
       "id": "kravchenko_glava_nvrsk_17677",
@@ -467,11 +467,11 @@
       "lon": 37.83,
       "title": "Сухумское шоссе (Шесхарис)",
       "category": "traffic",
-      "status": "Плотный трафик (6 баллов)",
-      "status_code": "warning",
+      "status": "Движение свободное",
+      "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Очередь грузового транспорта на терминалы Шесхарис и причалы НМТП. Движение в сторону Кабардинки замедлено.",
+      "desc": "Сухумское шоссе свободно. Подъезды к грузовым терминалам порта и цемзаводам без заторов.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
     {
