@@ -1,23 +1,23 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-11-29T14:00:59.827676+03:00",
-  "updated_at_human": "29.11.2026 в 14:00:59 (МСК)",
+  "updated_at_iso": "2026-11-29T14:30:49.144822+03:00",
+  "updated_at_human": "29.11.2026 в 14:30:49 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "storm",
-    "title": "Порывы норд-оста достигают 30.5 м/с. Действует предупреждение о сильном ветре.",
+    "title": "Порывы норд-оста достигают 30.9 м/с. Действует предупреждение о сильном ветре.",
     "source_name": "МКУ «Безопасный город» / ЕДДС",
     "source_url": "https://vk.ru/bgnvr",
     "level": "danger"
   },
   "weather": {
     "temperature": -1.0,
-    "apparent_temperature": -10.5,
+    "apparent_temperature": -10.6,
     "humidity": 81,
     "pressure_hpa": 1022,
     "wind_speed": 13.2,
-    "wind_gusts": 30.5,
+    "wind_gusts": 30.9,
     "wind_direction": 42,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Высокий (Шторм)",
@@ -109,7 +109,7 @@
     }
   },
   "marine": {
-    "water_temp": 13.7,
+    "water_temp": 13.6,
     "wave_height_m": 1.32,
     "wave_period_s": 4.0,
     "wave_points": "4 балла (Штормовое)",
@@ -366,7 +366,7 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.7°C",
+      "temp_water": "+13.6°C",
       "waves": "1.3 м (4 балла (Штормовое))",
       "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 13.2 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
@@ -379,7 +379,7 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.7°C",
+      "temp_water": "+13.6°C",
       "waves": "1.3 м (4 балла (Штормовое))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
@@ -392,7 +392,7 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.7°C",
+      "temp_water": "+13.6°C",
       "waves": "1.3 м (4 балла (Штормовое))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
@@ -405,7 +405,7 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.7°C",
+      "temp_water": "+13.6°C",
       "waves": "1.3 м (4 балла (Штормовое))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
@@ -418,9 +418,9 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.7°C",
+      "temp_water": "+13.6°C",
       "waves": "1.3 м (4 балла (Штормовое))",
-      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +13.7°C.",
+      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +13.6°C.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -431,7 +431,7 @@
       "category": "nature",
       "status": "Штатно",
       "status_code": "ok",
-      "temp_water": "+12.2°C",
+      "temp_water": "+12.1°C",
       "waves": "Штиль",
       "desc": "Живописная набережная горного озера, светомузыкальный фонтан, прогулочные зоны.",
       "source_url": "https://t.me/kravchenko_glava_nvrsk"
@@ -472,7 +472,7 @@
       "status_code": "danger",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 30.5 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы норд-оста на горном перевале достигают 30.9 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
       "source_url": "https://admnvrsk.ru"
     },
     {
