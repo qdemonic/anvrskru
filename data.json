@@ -1,23 +1,23 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-11-29T03:01:00.232169+03:00",
-  "updated_at_human": "29.11.2026 в 03:01:00 (МСК)",
+  "updated_at_iso": "2026-11-29T03:30:47.523585+03:00",
+  "updated_at_human": "29.11.2026 в 03:30:47 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "storm",
-    "title": "Порывы норд-оста достигают 28.1 м/с. Действует предупреждение о сильном ветре.",
+    "title": "Порывы норд-оста достигают 28.2 м/с. Действует предупреждение о сильном ветре.",
     "source_name": "МКУ «Безопасный город» / ЕДДС",
     "source_url": "https://vk.ru/bgnvr",
     "level": "danger"
   },
   "weather": {
     "temperature": -0.5,
-    "apparent_temperature": -9.5,
+    "apparent_temperature": -9.6,
     "humidity": 86,
     "pressure_hpa": 1022,
     "wind_speed": 12.6,
-    "wind_gusts": 28.1,
+    "wind_gusts": 28.2,
     "wind_direction": 43,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Высокий (Шторм)",
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 13.9,
-    "wave_height_m": 1.16,
+    "wave_height_m": 1.18,
     "wave_period_s": 3.8,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
@@ -444,7 +444,7 @@
       "status_code": "danger",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 28.1 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы норд-оста на горном перевале достигают 28.2 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
       "source_url": "https://admnvrsk.ru"
     },
     {
