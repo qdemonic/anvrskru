@@ -1,115 +1,30 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-11-30T06:30:45.416703+03:00",
-  "updated_at_human": "30.11.2026 в 06:30:45 (МСК)",
+  "updated_at_iso": "2026-11-30T07:00:57.983028+03:00",
+  "updated_at_human": "30.11.2026 в 07:00:57 (МСК)",
   "active_alert": {
     "is_active": true,
-    "type": "storm",
-    "title": "Порывы норд-оста достигают 30.2 м/с. Действует предупреждение о сильном ветре.",
-    "source_name": "МКУ «Безопасный город» / ЕДДС",
-    "source_url": "https://vk.ru/bgnvr",
-    "level": "danger"
+    "type": "emergency",
+    "title": "Специалисты филиала #РоссетиЮг – #Кубаньэнерго ведут усиленный контроль за работой энергообъектов в связи с непогодой",
+    "source_name": "МЦУ Новороссийск",
+    "source_url": "https://t.me/mtsunvrsk/47298",
+    "level": "warning"
   },
   "weather": {
-    "temperature": -2.0,
-    "apparent_temperature": -11.4,
-    "humidity": 79,
-    "pressure_hpa": 1023,
-    "wind_speed": 12.6,
-    "wind_gusts": 30.2,
-    "wind_direction": 41,
+    "temperature": 14.5,
+    "apparent_temperature": 11.8,
+    "humidity": 62,
+    "pressure_hpa": 1018,
+    "wind_speed": 16.0,
+    "wind_gusts": 22.0,
+    "wind_direction": 45,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
-    "bora_risk": "Высокий (Шторм)",
-    "hourly": [
-      {
-        "time": "00:00",
-        "wind": 12.4,
-        "gust": 30.8,
-        "temp": -2.0
-      },
-      {
-        "time": "01:00",
-        "wind": 12.5,
-        "gust": 29.5,
-        "temp": -1.9
-      },
-      {
-        "time": "02:00",
-        "wind": 13.1,
-        "gust": 31.2,
-        "temp": -1.9
-      },
-      {
-        "time": "03:00",
-        "wind": 12.8,
-        "gust": 31.2,
-        "temp": -1.8
-      },
-      {
-        "time": "04:00",
-        "wind": 12.6,
-        "gust": 30.6,
-        "temp": -1.8
-      },
-      {
-        "time": "05:00",
-        "wind": 12.5,
-        "gust": 30.1,
-        "temp": -1.8
-      },
-      {
-        "time": "06:00",
-        "wind": 12.5,
-        "gust": 29.7,
-        "temp": -1.9
-      },
-      {
-        "time": "07:00",
-        "wind": 12.7,
-        "gust": 30.2,
-        "temp": -2.0
-      },
-      {
-        "time": "08:00",
-        "wind": 12.8,
-        "gust": 30.6,
-        "temp": -2.0
-      },
-      {
-        "time": "09:00",
-        "wind": 13.0,
-        "gust": 30.9,
-        "temp": -1.9
-      },
-      {
-        "time": "10:00",
-        "wind": 12.9,
-        "gust": 30.9,
-        "temp": -1.7
-      },
-      {
-        "time": "11:00",
-        "wind": 12.7,
-        "gust": 30.6,
-        "temp": -1.5
-      }
-    ],
-    "tomorrow": {
-      "date": "2026-12-01",
-      "temp_max": -2,
-      "temp_min": -5,
-      "temp_max_str": "-2°",
-      "temp_min_str": "-5°C",
-      "wind_max": 12.2,
-      "wind_gusts_max": 29.2,
-      "condition_desc": "Пасмурно",
-      "condition_icon": "☁️",
-      "precip_prob": 13
-    }
+    "bora_risk": "Умеренный",
+    "hourly": []
   },
   "marine": {
-    "water_temp": 13.1,
+    "water_temp": 13.0,
     "wave_height_m": 1.4,
     "wave_period_s": 4.0,
     "wave_points": "4 балла (Штормовое)",
@@ -352,9 +267,9 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.1°C",
+      "temp_water": "+13.0°C",
       "waves": "1.4 м (4 балла (Штормовое))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 12.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 16.0 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -365,7 +280,7 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.1°C",
+      "temp_water": "+13.0°C",
       "waves": "1.4 м (4 балла (Штормовое))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
@@ -378,7 +293,7 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.1°C",
+      "temp_water": "+13.0°C",
       "waves": "1.4 м (4 балла (Штормовое))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
@@ -391,7 +306,7 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.1°C",
+      "temp_water": "+13.0°C",
       "waves": "1.4 м (4 балла (Штормовое))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
@@ -404,9 +319,9 @@
       "category": "beach",
       "status": "Шторм (Купание запрещено)",
       "status_code": "danger",
-      "temp_water": "+13.1°C",
+      "temp_water": "+13.0°C",
       "waves": "1.4 м (4 балла (Штормовое))",
-      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +13.1°C.",
+      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +13.0°C.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -417,7 +332,7 @@
       "category": "nature",
       "status": "Штатно",
       "status_code": "ok",
-      "temp_water": "+11.6°C",
+      "temp_water": "+11.5°C",
       "waves": "Штиль",
       "desc": "Живописная набережная горного озера, светомузыкальный фонтан, прогулочные зоны.",
       "source_url": "https://t.me/kravchenko_glava_nvrsk"
@@ -471,7 +386,7 @@
       "status_code": "danger",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 30.2 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы норд-оста на горном перевале достигают 22.0 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
       "source_url": "https://admnvrsk.ru"
     },
     {
