@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-01T21:00:59.546104+03:00",
-  "updated_at_human": "01.12.2026 в 21:00:59 (МСК)",
+  "updated_at_iso": "2026-12-01T21:30:52.371889+03:00",
+  "updated_at_human": "01.12.2026 в 21:30:52 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,12 +12,12 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": -4.0,
-    "apparent_temperature": -11.8,
+    "temperature": -3.9,
+    "apparent_temperature": -11.4,
     "humidity": 73,
     "pressure_hpa": 1027,
-    "wind_speed": 8.9,
-    "wind_gusts": 21.9,
+    "wind_speed": 8.6,
+    "wind_gusts": 21.4,
     "wind_direction": 45,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Умеренный",
@@ -368,7 +368,7 @@
       "status_code": "danger",
       "temp_water": "+11.9°C",
       "waves": "1.1 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 8.9 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 8.6 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -459,7 +459,7 @@
       "status_code": "danger",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 21.9 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы норд-оста на горном перевале достигают 21.4 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
       "source_url": "https://admnvrsk.ru"
     },
     {
