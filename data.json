@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-02T07:00:56.471075+03:00",
-  "updated_at_human": "02.12.2026 в 07:00:56 (МСК)",
+  "updated_at_iso": "2026-12-02T07:30:49.575434+03:00",
+  "updated_at_human": "02.12.2026 в 07:30:49 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": -3.1,
-    "apparent_temperature": -9.1,
-    "humidity": 70,
+    "temperature": -2.8,
+    "apparent_temperature": -9.0,
+    "humidity": 69,
     "pressure_hpa": 1026,
-    "wind_speed": 5.6,
-    "wind_gusts": 15.5,
-    "wind_direction": 29,
+    "wind_speed": 6.1,
+    "wind_gusts": 16.6,
+    "wind_direction": 30,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -42,67 +42,67 @@
       },
       {
         "time": "03:00",
-        "wind": 5.5,
+        "wind": 6.0,
         "gust": 13.9,
         "temp": -3.0
       },
       {
         "time": "04:00",
-        "wind": 5.6,
-        "gust": 14.4,
-        "temp": -3.2
-      },
-      {
-        "time": "05:00",
-        "wind": 5.7,
-        "gust": 14.8,
-        "temp": -3.4
-      },
-      {
-        "time": "06:00",
-        "wind": 5.7,
-        "gust": 14.9,
+        "wind": 6.0,
+        "gust": 15.2,
         "temp": -3.3
       },
       {
-        "time": "07:00",
-        "wind": 5.6,
-        "gust": 15.5,
+        "time": "05:00",
+        "wind": 6.1,
+        "gust": 15.8,
         "temp": -3.1
       },
       {
+        "time": "06:00",
+        "wind": 6.2,
+        "gust": 15.9,
+        "temp": -3.1
+      },
+      {
+        "time": "07:00",
+        "wind": 6.2,
+        "gust": 16.6,
+        "temp": -3.0
+      },
+      {
         "time": "08:00",
-        "wind": 5.5,
-        "gust": 15.4,
-        "temp": -2.9
+        "wind": 6.0,
+        "gust": 16.6,
+        "temp": -2.5
       },
       {
         "time": "09:00",
-        "wind": 5.4,
-        "gust": 15.1,
-        "temp": -2.4
+        "wind": 5.9,
+        "gust": 16.0,
+        "temp": -1.9
       },
       {
         "time": "10:00",
-        "wind": 5.4,
-        "gust": 15.0,
-        "temp": -1.4
+        "wind": 5.5,
+        "gust": 15.9,
+        "temp": -0.9
       },
       {
         "time": "11:00",
-        "wind": 5.3,
-        "gust": 14.9,
-        "temp": -0.4
+        "wind": 5.5,
+        "gust": 15.7,
+        "temp": -0.0
       }
     ],
     "tomorrow": {
       "date": "2026-12-03",
-      "temp_max": 2,
+      "temp_max": 3,
       "temp_min": 0,
-      "temp_max_str": "+2°",
+      "temp_max_str": "+3°",
       "temp_min_str": "0°C",
-      "wind_max": 4.3,
-      "wind_gusts_max": 12.1,
+      "wind_max": 4.7,
+      "wind_gusts_max": 13.4,
       "condition_desc": "Пасмурно",
       "condition_icon": "☁️",
       "precip_prob": 0
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 11.8,
-    "wave_height_m": 0.82,
+    "wave_height_m": 0.8,
     "wave_period_s": 3.4,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
@@ -368,7 +368,7 @@
       "status_code": "warning",
       "temp_water": "+11.8°C",
       "waves": "0.8 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 5.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 6.1 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -459,7 +459,7 @@
       "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы ветра на перевале до 15.5 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
+      "desc": "Порывы ветра на перевале до 16.6 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
       "source_url": "https://admnvrsk.ru"
     },
     {
