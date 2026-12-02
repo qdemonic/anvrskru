@@ -1,12 +1,12 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-02T19:01:03.403389+03:00",
-  "updated_at_human": "02.12.2026 в 19:01:03 (МСК)",
+  "updated_at_iso": "2026-12-02T19:30:59.541805+03:00",
+  "updated_at_human": "02.12.2026 в 19:30:59 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": -0.5,
-    "apparent_temperature": -6.0,
+    "temperature": -0.4,
+    "apparent_temperature": -5.9,
     "humidity": 61,
     "pressure_hpa": 1025,
     "wind_speed": 4.8,
