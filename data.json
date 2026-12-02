@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-02T16:01:08.344568+03:00",
-  "updated_at_human": "02.12.2026 в 16:01:08 (МСК)",
+  "updated_at_iso": "2026-12-02T16:30:52.462974+03:00",
+  "updated_at_human": "02.12.2026 в 16:30:52 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 0.6,
-    "apparent_temperature": -4.9,
-    "humidity": 56,
+    "temperature": 0.3,
+    "apparent_temperature": -5.2,
+    "humidity": 57,
     "pressure_hpa": 1025,
-    "wind_speed": 4.7,
-    "wind_gusts": 12.6,
-    "wind_direction": 27,
+    "wind_speed": 4.8,
+    "wind_gusts": 12.7,
+    "wind_direction": 26,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -382,7 +382,7 @@
       "status_code": "ok",
       "temp_water": "+11.8°C",
       "waves": "0.7 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 4.7 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 4.8 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -486,7 +486,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (12.6 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (12.7 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
