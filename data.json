@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-04T23:30:51.365959+03:00",
-  "updated_at_human": "04.12.2026 в 23:30:51 (МСК)",
+  "updated_at_iso": "2026-12-05T00:00:58.843131+03:00",
+  "updated_at_human": "05.12.2026 в 00:00:58 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -13,116 +13,116 @@
   },
   "weather": {
     "temperature": 0.1,
-    "apparent_temperature": -3.1,
-    "humidity": 87,
+    "apparent_temperature": -3.0,
+    "humidity": 88,
     "pressure_hpa": 1020,
-    "wind_speed": 1.5,
+    "wind_speed": 1.4,
     "wind_gusts": 3.6,
-    "wind_direction": 323,
+    "wind_direction": 321,
     "wind_direction_name": "Северный / СЗ",
     "bora_risk": "Низкий",
     "hourly": [
       {
         "time": "00:00",
-        "wind": 3.6,
-        "gust": 9.3,
-        "temp": -0.0
+        "wind": 1.4,
+        "gust": 3.6,
+        "temp": 0.1
       },
       {
         "time": "01:00",
-        "wind": 3.8,
-        "gust": 9.8,
-        "temp": -0.3
+        "wind": 1.5,
+        "gust": 3.6,
+        "temp": 0.1
       },
       {
         "time": "02:00",
-        "wind": 3.7,
-        "gust": 9.8,
+        "wind": 1.4,
+        "gust": 3.7,
         "temp": 0.1
       },
       {
         "time": "03:00",
-        "wind": 3.8,
-        "gust": 9.7,
-        "temp": -0.3
+        "wind": 1.2,
+        "gust": 3.4,
+        "temp": -0.1
       },
       {
         "time": "04:00",
-        "wind": 3.7,
-        "gust": 9.9,
-        "temp": -0.5
+        "wind": 1.2,
+        "gust": 2.9,
+        "temp": -0.3
       },
       {
         "time": "05:00",
-        "wind": 3.6,
-        "gust": 9.5,
-        "temp": -0.9
+        "wind": 1.1,
+        "gust": 2.7,
+        "temp": -0.8
       },
       {
         "time": "06:00",
-        "wind": 3.2,
-        "gust": 9.1,
-        "temp": -1.5
+        "wind": 1.0,
+        "gust": 2.5,
+        "temp": -1.3
       },
       {
         "time": "07:00",
-        "wind": 3.3,
-        "gust": 8.1,
-        "temp": -2.0
+        "wind": 0.9,
+        "gust": 2.1,
+        "temp": -1.6
       },
       {
         "time": "08:00",
-        "wind": 3.1,
-        "gust": 8.0,
-        "temp": -2.1
+        "wind": 1.1,
+        "gust": 2.6,
+        "temp": -1.5
       },
       {
         "time": "09:00",
-        "wind": 3.6,
-        "gust": 7.7,
-        "temp": -2.1
+        "wind": 0.8,
+        "gust": 2.3,
+        "temp": -1.0
       },
       {
         "time": "10:00",
-        "wind": 3.4,
-        "gust": 8.1,
-        "temp": -1.8
+        "wind": 0.6,
+        "gust": 1.8,
+        "temp": 0.2
       },
       {
         "time": "11:00",
-        "wind": 3.2,
-        "gust": 7.8,
-        "temp": -1.4
+        "wind": 0.1,
+        "gust": 1.5,
+        "temp": 1.6
       }
     ],
     "tomorrow": {
-      "date": "2026-12-05",
-      "temp_max": 3,
-      "temp_min": -2,
-      "temp_max_str": "+3°",
-      "temp_min_str": "-2°C",
-      "wind_max": 4.8,
-      "wind_gusts_max": 11.6,
-      "condition_desc": "Малооблачно",
-      "condition_icon": "🌤️",
-      "precip_prob": 10
+      "date": "2026-12-06",
+      "temp_max": -2,
+      "temp_min": -6,
+      "temp_max_str": "-2°",
+      "temp_min_str": "-6°C",
+      "wind_max": 8.9,
+      "wind_gusts_max": 21.0,
+      "condition_desc": "Снег",
+      "condition_icon": "🌨️",
+      "precip_prob": 5
     }
   },
   "marine": {
     "water_temp": 11.7,
-    "wave_height_m": 0.36,
+    "wave_height_m": 0.38,
     "wave_period_s": 4.2,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
   },
   "eco": {
-    "aqi": 34,
-    "pm25": 9,
-    "status": "Норма",
-    "level": "ok",
-    "plume_short": "Снос на Кабардинку / море",
-    "plume_desc": "Северный/СЗ поток уносит шлейф вдоль Сухумского шоссе в сторону Кабардинки и открытого моря, минуя жилые кварталы.",
+    "aqi": 52,
+    "pm25": 14,
+    "status": "Умеренный",
+    "level": "warning",
+    "plume_short": "Застой над промзоной",
+    "plume_desc": "Штиль. Слабое рассеивание, локальное накопление пыли и взвешенных частиц над промзоной Шесхарис и цемзаводами.",
     "station_name": "Экопост «Шесхарис / Пролетарий»"
   },
   "districts": [
@@ -340,7 +340,7 @@
       "status_code": "ok",
       "temp_water": "+11.7°C",
       "waves": "0.4 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Северный / СЗ 1.5 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Северный / СЗ 1.4 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -453,11 +453,11 @@
       "lon": 37.822,
       "title": "Экопост «Новоросцемент / Пролетарий»",
       "category": "eco",
-      "status": "AQI 34 (Норма)",
-      "status_code": "ok",
+      "status": "AQI 52 (Умеренный)",
+      "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Северный/СЗ поток уносит шлейф вдоль Сухумского шоссе в сторону Кабардинки и открытого моря, минуя жилые кварталы.",
+      "desc": "Штиль. Слабое рассеивание, локальное накопление пыли и взвешенных частиц над промзоной Шесхарис и цемзаводами.",
       "source_url": "https://admnvrsk.ru"
     }
   ],
