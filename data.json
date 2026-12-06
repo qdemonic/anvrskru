@@ -1,101 +1,101 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-07T00:30:45.831612+03:00",
-  "updated_at_human": "07.12.2026 в 00:30:45 (МСК)",
+  "updated_at_iso": "2026-12-07T01:00:52.556012+03:00",
+  "updated_at_human": "07.12.2026 в 01:00:52 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": -6.8,
-    "apparent_temperature": -13.3,
-    "humidity": 80,
+    "temperature": -7.1,
+    "apparent_temperature": -13.6,
+    "humidity": 79,
     "pressure_hpa": 1025,
     "wind_speed": 6.2,
-    "wind_gusts": 14.3,
-    "wind_direction": 34,
+    "wind_gusts": 14.7,
+    "wind_direction": 35,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
       {
         "time": "00:00",
-        "wind": 6.2,
-        "gust": 14.9,
-        "temp": -6.9
+        "wind": 6.4,
+        "gust": 15.1,
+        "temp": -7.2
       },
       {
         "time": "01:00",
-        "wind": 6.1,
-        "gust": 14.3,
-        "temp": -6.8
+        "wind": 6.2,
+        "gust": 14.7,
+        "temp": -7.1
       },
       {
         "time": "02:00",
-        "wind": 6.1,
-        "gust": 15.0,
-        "temp": -6.9
+        "wind": 5.8,
+        "gust": 14.5,
+        "temp": -7.0
       },
       {
         "time": "03:00",
-        "wind": 6.5,
-        "gust": 15.2,
+        "wind": 5.7,
+        "gust": 14.2,
         "temp": -6.9
       },
       {
         "time": "04:00",
-        "wind": 6.0,
-        "gust": 15.0,
-        "temp": -6.7
+        "wind": 5.7,
+        "gust": 13.1,
+        "temp": -7.0
       },
       {
         "time": "05:00",
-        "wind": 6.2,
-        "gust": 15.2,
-        "temp": -6.7
+        "wind": 5.9,
+        "gust": 13.5,
+        "temp": -7.1
       },
       {
         "time": "06:00",
-        "wind": 6.7,
-        "gust": 15.4,
-        "temp": -6.7
+        "wind": 5.9,
+        "gust": 13.6,
+        "temp": -7.0
       },
       {
         "time": "07:00",
-        "wind": 6.5,
-        "gust": 15.4,
-        "temp": -6.7
+        "wind": 6.0,
+        "gust": 14.7,
+        "temp": -7.0
       },
       {
         "time": "08:00",
-        "wind": 6.8,
-        "gust": 15.7,
-        "temp": -6.7
+        "wind": 6.0,
+        "gust": 15.1,
+        "temp": -7.1
       },
       {
         "time": "09:00",
-        "wind": 6.7,
-        "gust": 15.8,
-        "temp": -6.9
+        "wind": 6.6,
+        "gust": 15.4,
+        "temp": -7.0
       },
       {
         "time": "10:00",
-        "wind": 7.0,
-        "gust": 16.2,
-        "temp": -6.5
+        "wind": 6.7,
+        "gust": 15.6,
+        "temp": -6.7
       },
       {
         "time": "11:00",
-        "wind": 7.1,
+        "wind": 7.5,
         "gust": 18.8,
-        "temp": -6.3
+        "temp": -6.4
       }
     ],
     "tomorrow": {
       "date": "2026-12-08",
-      "temp_max": 0,
+      "temp_max": -2,
       "temp_min": -6,
-      "temp_max_str": "0°",
+      "temp_max_str": "-2°",
       "temp_min_str": "-6°C",
-      "wind_max": 6.2,
-      "wind_gusts_max": 14.7,
+      "wind_max": 6.0,
+      "wind_gusts_max": 13.7,
       "condition_desc": "Снег",
       "condition_icon": "🌨️",
       "precip_prob": 13
@@ -465,7 +465,7 @@
       "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы ветра на перевале до 14.3 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
+      "desc": "Порывы ветра на перевале до 14.7 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
       "source_url": "https://admnvrsk.ru"
     },
     {
