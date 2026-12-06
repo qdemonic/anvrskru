@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-06T11:04:17.882975+03:00",
-  "updated_at_human": "06.12.2026 в 11:04:17 (МСК)",
+  "updated_at_iso": "2026-12-06T11:30:46.365627+03:00",
+  "updated_at_human": "06.12.2026 в 11:30:46 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": -5.6,
-    "apparent_temperature": -12.4,
-    "humidity": 73,
+    "temperature": -5.4,
+    "apparent_temperature": -12.2,
+    "humidity": 72,
     "pressure_hpa": 1027,
     "wind_speed": 6.9,
-    "wind_gusts": 15.7,
-    "wind_direction": 39,
+    "wind_gusts": 15.8,
+    "wind_direction": 40,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -103,7 +103,7 @@
   },
   "marine": {
     "water_temp": 11.5,
-    "wave_height_m": 0.62,
+    "wave_height_m": 0.64,
     "wave_period_s": 3.0,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
@@ -465,7 +465,7 @@
       "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы ветра на перевале до 15.7 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
+      "desc": "Порывы ветра на перевале до 15.8 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
       "source_url": "https://admnvrsk.ru"
     },
     {
