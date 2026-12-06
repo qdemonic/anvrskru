@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-06T15:30:43.745284+03:00",
-  "updated_at_human": "06.12.2026 в 15:30:43 (МСК)",
+  "updated_at_iso": "2026-12-06T16:00:59.747510+03:00",
+  "updated_at_human": "06.12.2026 в 16:00:59 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": -5.4,
-    "apparent_temperature": -12.0,
-    "humidity": 77,
+    "temperature": -5.7,
+    "apparent_temperature": -12.5,
+    "humidity": 78,
     "pressure_hpa": 1026,
-    "wind_speed": 6.7,
+    "wind_speed": 7.0,
     "wind_gusts": 16.0,
-    "wind_direction": 40,
+    "wind_direction": 41,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -103,7 +103,7 @@
   },
   "marine": {
     "water_temp": 11.4,
-    "wave_height_m": 0.7,
+    "wave_height_m": 0.72,
     "wave_period_s": 3.1,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
@@ -361,7 +361,7 @@
       "status_code": "warning",
       "temp_water": "+11.4°C",
       "waves": "0.7 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 6.7 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 7.0 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
