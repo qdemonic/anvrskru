@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-06T12:30:51.056991+03:00",
-  "updated_at_human": "06.12.2026 в 12:30:51 (МСК)",
+  "updated_at_iso": "2026-12-06T13:00:56.925520+03:00",
+  "updated_at_human": "06.12.2026 в 13:00:56 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": -5.1,
-    "apparent_temperature": -11.9,
-    "humidity": 71,
+    "temperature": -5.0,
+    "apparent_temperature": -11.7,
+    "humidity": 72,
     "pressure_hpa": 1026,
-    "wind_speed": 6.7,
-    "wind_gusts": 15.6,
-    "wind_direction": 42,
+    "wind_speed": 6.8,
+    "wind_gusts": 15.9,
+    "wind_direction": 43,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -71,20 +71,20 @@
       },
       {
         "time": "09:00",
-        "wind": 6.5,
+        "wind": 6.3,
         "gust": 14.7,
-        "temp": -6.1
+        "temp": -6.0
       },
       {
         "time": "10:00",
-        "wind": 6.8,
-        "gust": 15.3,
+        "wind": 6.7,
+        "gust": 15.0,
         "temp": -6.0
       },
       {
         "time": "11:00",
-        "wind": 6.9,
-        "gust": 15.7,
+        "wind": 7.0,
+        "gust": 15.8,
         "temp": -5.6
       }
     ],
@@ -94,8 +94,8 @@
       "temp_min": -7,
       "temp_max_str": "-5°",
       "temp_min_str": "-7°C",
-      "wind_max": 9.5,
-      "wind_gusts_max": 22.4,
+      "wind_max": 8.7,
+      "wind_gusts_max": 20.3,
       "condition_desc": "Снег",
       "condition_icon": "🌨️",
       "precip_prob": 15
@@ -103,7 +103,7 @@
   },
   "marine": {
     "water_temp": 11.4,
-    "wave_height_m": 0.64,
+    "wave_height_m": 0.66,
     "wave_period_s": 3.0,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
@@ -360,8 +360,8 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.4°C",
-      "waves": "0.6 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 6.7 м/с. Спасательный пост дежурит.",
+      "waves": "0.7 м (2 балла (Умеренное))",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 6.8 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -373,7 +373,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.4°C",
-      "waves": "0.6 м (2 балла (Умеренное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
@@ -386,7 +386,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.4°C",
-      "waves": "0.6 м (2 балла (Умеренное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -399,7 +399,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.4°C",
-      "waves": "0.6 м (2 балла (Умеренное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -412,7 +412,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.4°C",
-      "waves": "0.6 м (2 балла (Умеренное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +11.4°C.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -465,7 +465,7 @@
       "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы ветра на перевале до 15.6 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
+      "desc": "Порывы ветра на перевале до 15.9 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
       "source_url": "https://admnvrsk.ru"
     },
     {
