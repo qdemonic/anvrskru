@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-06T05:00:53.803639+03:00",
-  "updated_at_human": "06.12.2026 в 05:00:53 (МСК)",
+  "updated_at_iso": "2026-12-06T05:30:44.918615+03:00",
+  "updated_at_human": "06.12.2026 в 05:30:44 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": -4.7,
-    "apparent_temperature": -10.5,
+    "temperature": -4.8,
+    "apparent_temperature": -10.6,
     "humidity": 77,
     "pressure_hpa": 1026,
     "wind_speed": 5.1,
-    "wind_gusts": 12.1,
-    "wind_direction": 35,
+    "wind_gusts": 11.7,
+    "wind_direction": 33,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -104,7 +104,7 @@
   "marine": {
     "water_temp": 11.5,
     "wave_height_m": 0.52,
-    "wave_period_s": 3.1,
+    "wave_period_s": 3.0,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -437,7 +437,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (12.1 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (11.7 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
