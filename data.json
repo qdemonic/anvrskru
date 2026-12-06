@@ -1,15 +1,15 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-06T19:30:44.330934+03:00",
-  "updated_at_human": "06.12.2026 в 19:30:44 (МСК)",
+  "updated_at_iso": "2026-12-06T20:00:55.147940+03:00",
+  "updated_at_human": "06.12.2026 в 20:00:55 (МСК)",
   "active_alert": null,
   "weather": {
     "temperature": -6.5,
-    "apparent_temperature": -13.7,
-    "humidity": 80,
+    "apparent_temperature": -13.6,
+    "humidity": 79,
     "pressure_hpa": 1026,
-    "wind_speed": 7.6,
+    "wind_speed": 7.5,
     "wind_gusts": 19.4,
     "wind_direction": 40,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
@@ -102,7 +102,7 @@
     }
   },
   "marine": {
-    "water_temp": 11.4,
+    "water_temp": 11.3,
     "wave_height_m": 0.76,
     "wave_period_s": 3.2,
     "wave_points": "3 балла (Заметное)",
@@ -359,9 +359,9 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.4°C",
+      "temp_water": "+11.3°C",
       "waves": "0.8 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 7.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 7.5 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -372,7 +372,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.4°C",
+      "temp_water": "+11.3°C",
       "waves": "0.8 м (3 балла (Заметное))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
@@ -385,7 +385,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.4°C",
+      "temp_water": "+11.3°C",
       "waves": "0.8 м (3 балла (Заметное))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
@@ -398,7 +398,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.4°C",
+      "temp_water": "+11.3°C",
       "waves": "0.8 м (3 балла (Заметное))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
@@ -411,9 +411,9 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.4°C",
+      "temp_water": "+11.3°C",
       "waves": "0.8 м (3 балла (Заметное))",
-      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +11.4°C.",
+      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +11.3°C.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -474,11 +474,11 @@
       "lon": 37.83,
       "title": "Сухумское шоссе (Шесхарис)",
       "category": "traffic",
-      "status": "Плотный трафик (6 баллов)",
-      "status_code": "warning",
+      "status": "Движение свободное",
+      "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Очередь грузового транспорта на терминалы Шесхарис и причалы НМТП. Движение в сторону Кабардинки замедлено.",
+      "desc": "Сухумское шоссе свободно. Подъезды к грузовым терминалам порта и цемзаводам без заторов.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
     {
