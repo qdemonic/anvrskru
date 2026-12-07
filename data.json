@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-07T19:08:48.579310+03:00",
-  "updated_at_human": "07.12.2026 в 19:08:48 (МСК)",
+  "updated_at_iso": "2026-12-07T19:30:47.409491+03:00",
+  "updated_at_human": "07.12.2026 в 19:30:47 (МСК)",
   "active_alert": null,
   "weather": {
     "temperature": -5.6,
-    "apparent_temperature": -12.5,
+    "apparent_temperature": -12.6,
     "humidity": 83,
     "pressure_hpa": 1021,
-    "wind_speed": 7.2,
-    "wind_gusts": 17.1,
-    "wind_direction": 24,
+    "wind_speed": 7.5,
+    "wind_gusts": 17.7,
+    "wind_direction": 23,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Умеренный",
     "hourly": [
@@ -94,8 +94,8 @@
       "temp_min": -6,
       "temp_max_str": "-2°",
       "temp_min_str": "-6°C",
-      "wind_max": 6.6,
-      "wind_gusts_max": 15.8,
+      "wind_max": 6.5,
+      "wind_gusts_max": 15.6,
       "condition_desc": "Снег",
       "condition_icon": "🌨️",
       "precip_prob": 5
@@ -104,7 +104,7 @@
   "marine": {
     "water_temp": 11.0,
     "wave_height_m": 0.68,
-    "wave_period_s": 3.3,
+    "wave_period_s": 3.2,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -361,7 +361,7 @@
       "status_code": "warning",
       "temp_water": "+11.0°C",
       "waves": "0.7 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 7.2 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 7.5 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -452,7 +452,7 @@
       "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы ветра на перевале до 17.1 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
+      "desc": "Порывы ветра на перевале до 17.7 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
       "source_url": "https://admnvrsk.ru"
     },
     {
