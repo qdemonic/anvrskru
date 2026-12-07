@@ -1,24 +1,109 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-07T23:31:00.929475+03:00",
-  "updated_at_human": "07.12.2026 в 23:31:00 (МСК)",
+  "updated_at_iso": "2026-12-08T00:01:00.834728+03:00",
+  "updated_at_human": "08.12.2026 в 00:01:00 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": 14.5,
-    "apparent_temperature": 11.8,
-    "humidity": 62,
-    "pressure_hpa": 1018,
-    "wind_speed": 16.0,
-    "wind_gusts": 22.0,
-    "wind_direction": 45,
+    "temperature": -5.9,
+    "apparent_temperature": -12.6,
+    "humidity": 83,
+    "pressure_hpa": 1021,
+    "wind_speed": 6.9,
+    "wind_gusts": 16.5,
+    "wind_direction": 27,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
-    "bora_risk": "Умеренный",
-    "hourly": []
+    "bora_risk": "Низкий",
+    "hourly": [
+      {
+        "time": "00:00",
+        "wind": 6.9,
+        "gust": 16.5,
+        "temp": -5.9
+      },
+      {
+        "time": "01:00",
+        "wind": 6.4,
+        "gust": 15.9,
+        "temp": -5.9
+      },
+      {
+        "time": "02:00",
+        "wind": 5.7,
+        "gust": 14.3,
+        "temp": -5.8
+      },
+      {
+        "time": "03:00",
+        "wind": 5.5,
+        "gust": 12.8,
+        "temp": -5.8
+      },
+      {
+        "time": "04:00",
+        "wind": 5.0,
+        "gust": 12.2,
+        "temp": -5.8
+      },
+      {
+        "time": "05:00",
+        "wind": 5.0,
+        "gust": 12.0,
+        "temp": -5.7
+      },
+      {
+        "time": "06:00",
+        "wind": 4.8,
+        "gust": 11.2,
+        "temp": -5.6
+      },
+      {
+        "time": "07:00",
+        "wind": 4.5,
+        "gust": 10.7,
+        "temp": -5.5
+      },
+      {
+        "time": "08:00",
+        "wind": 4.2,
+        "gust": 10.0,
+        "temp": -5.4
+      },
+      {
+        "time": "09:00",
+        "wind": 3.9,
+        "gust": 9.4,
+        "temp": -5.0
+      },
+      {
+        "time": "10:00",
+        "wind": 3.5,
+        "gust": 8.8,
+        "temp": -4.3
+      },
+      {
+        "time": "11:00",
+        "wind": 3.4,
+        "gust": 8.0,
+        "temp": -3.6
+      }
+    ],
+    "tomorrow": {
+      "date": "2026-12-09",
+      "temp_max": 5,
+      "temp_min": -4,
+      "temp_max_str": "+5°",
+      "temp_min_str": "-4°C",
+      "wind_max": 6.4,
+      "wind_gusts_max": 16.2,
+      "condition_desc": "Ясно",
+      "condition_icon": "☀️",
+      "precip_prob": 100
+    }
   },
   "marine": {
-    "water_temp": 11.0,
-    "wave_height_m": 0.58,
+    "water_temp": 10.9,
+    "wave_height_m": 0.56,
     "wave_period_s": 3.1,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
@@ -258,11 +343,11 @@
       "lon": 37.7985,
       "title": "Пляж Алексино",
       "category": "beach",
-      "status": "Шторм (Купание запрещено)",
-      "status_code": "danger",
-      "temp_water": "+11.0°C",
+      "status": "Умеренное волнение",
+      "status_code": "warning",
+      "temp_water": "+10.9°C",
       "waves": "0.6 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 16.0 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 6.9 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -271,9 +356,9 @@
       "lon": 37.8028,
       "title": "Суджукская коса и Лагуна",
       "category": "beach",
-      "status": "Шторм (Купание запрещено)",
-      "status_code": "danger",
-      "temp_water": "+11.0°C",
+      "status": "Умеренное волнение",
+      "status_code": "warning",
+      "temp_water": "+10.9°C",
       "waves": "0.6 м (2 балла (Умеренное))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
@@ -284,9 +369,9 @@
       "lon": 37.785,
       "title": "Центральный городской пляж",
       "category": "beach",
-      "status": "Шторм (Купание запрещено)",
-      "status_code": "danger",
-      "temp_water": "+11.0°C",
+      "status": "Умеренное волнение",
+      "status_code": "warning",
+      "temp_water": "+10.9°C",
       "waves": "0.6 м (2 балла (Умеренное))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
@@ -297,9 +382,9 @@
       "lon": 37.763,
       "title": "Пляж Мысхако (Колдун-гора)",
       "category": "beach",
-      "status": "Шторм (Купание запрещено)",
-      "status_code": "danger",
-      "temp_water": "+11.0°C",
+      "status": "Умеренное волнение",
+      "status_code": "warning",
+      "temp_water": "+10.9°C",
       "waves": "0.6 м (2 балла (Умеренное))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
@@ -310,11 +395,11 @@
       "lon": 37.702,
       "title": "Пляж Широкая Балка",
       "category": "beach",
-      "status": "Шторм (Купание запрещено)",
-      "status_code": "danger",
-      "temp_water": "+11.0°C",
+      "status": "Умеренное волнение",
+      "status_code": "warning",
+      "temp_water": "+10.9°C",
       "waves": "0.6 м (2 балла (Умеренное))",
-      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +11.0°C.",
+      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +10.9°C.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -362,11 +447,11 @@
       "lon": 37.697,
       "title": "Перевал «Волчьи ворота» (А-146)",
       "category": "traffic",
-      "status": "Шквалы (Опасно для фур)",
-      "status_code": "danger",
+      "status": "Боковой ветер",
+      "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 22.0 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы ветра на перевале до 16.5 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
       "source_url": "https://admnvrsk.ru"
     },
     {
