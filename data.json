@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-07T09:00:57.717104+03:00",
-  "updated_at_human": "07.12.2026 в 09:00:57 (МСК)",
+  "updated_at_iso": "2026-12-07T09:30:49.368737+03:00",
+  "updated_at_human": "07.12.2026 в 09:30:49 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,15 +12,15 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": -7.1,
+    "temperature": -6.9,
     "apparent_temperature": -13.7,
     "humidity": 82,
     "pressure_hpa": 1022,
-    "wind_speed": 6.6,
-    "wind_gusts": 16.3,
+    "wind_speed": 6.9,
+    "wind_gusts": 17.0,
     "wind_direction": 26,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
-    "bora_risk": "Низкий",
+    "bora_risk": "Умеренный",
     "hourly": [
       {
         "time": "00:00",
@@ -340,7 +340,7 @@
       "status_code": "warning",
       "temp_water": "+11.1°C",
       "waves": "0.8 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 6.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 6.9 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -431,7 +431,7 @@
       "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы ветра на перевале до 16.3 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
+      "desc": "Порывы ветра на перевале до 17.0 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
       "source_url": "https://admnvrsk.ru"
     },
     {
