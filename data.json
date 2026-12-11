@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-11T15:01:06.303908+03:00",
-  "updated_at_human": "11.12.2026 в 15:01:06 (МСК)",
+  "updated_at_iso": "2026-12-11T15:30:48.460662+03:00",
+  "updated_at_human": "11.12.2026 в 15:30:48 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -13,12 +13,12 @@
   },
   "weather": {
     "temperature": 6.1,
-    "apparent_temperature": 3.9,
-    "humidity": 87,
-    "pressure_hpa": 1012,
-    "wind_speed": 1.4,
-    "wind_gusts": 3.9,
-    "wind_direction": 192,
+    "apparent_temperature": 4.0,
+    "humidity": 86,
+    "pressure_hpa": 1013,
+    "wind_speed": 1.3,
+    "wind_gusts": 3.0,
+    "wind_direction": 184,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -109,9 +109,9 @@
     }
   },
   "marine": {
-    "water_temp": 11.5,
+    "water_temp": 11.6,
     "wave_height_m": 0.92,
-    "wave_period_s": 5.8,
+    "wave_period_s": 5.6,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -380,9 +380,9 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.5°C",
+      "temp_water": "+11.6°C",
       "waves": "0.9 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 1.4 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 1.3 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -393,7 +393,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.5°C",
+      "temp_water": "+11.6°C",
       "waves": "0.9 м (3 балла (Заметное))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
@@ -406,7 +406,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.5°C",
+      "temp_water": "+11.6°C",
       "waves": "0.9 м (3 балла (Заметное))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
@@ -419,7 +419,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.5°C",
+      "temp_water": "+11.6°C",
       "waves": "0.9 м (3 балла (Заметное))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
@@ -432,9 +432,9 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.5°C",
+      "temp_water": "+11.6°C",
       "waves": "0.9 м (3 балла (Заметное))",
-      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +11.5°C.",
+      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +11.6°C.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -445,7 +445,7 @@
       "category": "nature",
       "status": "Штатно",
       "status_code": "ok",
-      "temp_water": "+10.0°C",
+      "temp_water": "+10.1°C",
       "waves": "Штиль",
       "desc": "Живописная набережная горного озера, светомузыкальный фонтан, прогулочные зоны.",
       "source_url": "https://t.me/kravchenko_glava_nvrsk"
@@ -473,7 +473,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (3.9 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (3.0 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
