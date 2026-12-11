@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-11T14:49:41.275169+03:00",
-  "updated_at_human": "11.12.2026 в 14:49:41 (МСК)",
+  "updated_at_iso": "2026-12-11T15:01:06.303908+03:00",
+  "updated_at_human": "11.12.2026 в 15:01:06 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 6.4,
-    "apparent_temperature": 4.2,
-    "humidity": 86,
+    "temperature": 6.1,
+    "apparent_temperature": 3.9,
+    "humidity": 87,
     "pressure_hpa": 1012,
-    "wind_speed": 1.6,
-    "wind_gusts": 4.1,
-    "wind_direction": 184,
+    "wind_speed": 1.4,
+    "wind_gusts": 3.9,
+    "wind_direction": 192,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -102,7 +102,7 @@
       "temp_max_str": "+12°",
       "temp_min_str": "+8°C",
       "wind_max": 8.2,
-      "wind_gusts_max": 19.0,
+      "wind_gusts_max": 18.1,
       "condition_desc": "Дождь",
       "condition_icon": "🌧️",
       "precip_prob": 80
@@ -117,12 +117,12 @@
     "ships_on_roadstead": 16
   },
   "eco": {
-    "aqi": 46,
-    "pm25": 12,
+    "aqi": 52,
+    "pm25": 14,
     "status": "Умеренный",
-    "level": "ok",
-    "plume_short": "Прижим к Маркотху",
-    "plume_desc": "Морской бриз («моряк») прижимает шлейф выбросов к склонам Маркотхского хребта над Сухумским шоссе.",
+    "level": "warning",
+    "plume_short": "Застой над промзоной",
+    "plume_desc": "Штиль. Слабое рассеивание, локальное накопление пыли и взвешенных частиц над промзоной Шесхарис и цемзаводами.",
     "station_name": "Экопост «Шесхарис / Пролетарий»"
   },
   "districts": [
@@ -382,7 +382,7 @@
       "status_code": "warning",
       "temp_water": "+11.5°C",
       "waves": "0.9 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 1.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 1.4 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -473,7 +473,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (4.1 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (3.9 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -495,11 +495,11 @@
       "lon": 37.822,
       "title": "Экопост «Новоросцемент / Пролетарий»",
       "category": "eco",
-      "status": "AQI 46 (Умеренный)",
-      "status_code": "ok",
+      "status": "AQI 52 (Умеренный)",
+      "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Морской бриз («моряк») прижимает шлейф выбросов к склонам Маркотхского хребта над Сухумским шоссе.",
+      "desc": "Штиль. Слабое рассеивание, локальное накопление пыли и взвешенных частиц над промзоной Шесхарис и цемзаводами.",
       "source_url": "https://admnvrsk.ru"
     }
   ],
