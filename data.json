@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-12T07:43:43.315065+03:00",
-  "updated_at_human": "12.12.2026 в 07:43:43 (МСК)",
+  "updated_at_iso": "2026-12-12T08:00:56.865929+03:00",
+  "updated_at_human": "12.12.2026 в 08:00:56 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": 9.6,
-    "apparent_temperature": 5.2,
+    "temperature": 9.7,
+    "apparent_temperature": 5.4,
     "humidity": 79,
     "pressure_hpa": 1013,
-    "wind_speed": 6.6,
+    "wind_speed": 6.3,
     "wind_gusts": 13.6,
-    "wind_direction": 169,
+    "wind_direction": 168,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -103,7 +103,7 @@
   },
   "marine": {
     "water_temp": 12.1,
-    "wave_height_m": 1.16,
+    "wave_height_m": 1.18,
     "wave_period_s": 4.7,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
@@ -361,7 +361,7 @@
       "status_code": "warning",
       "temp_water": "+12.1°C",
       "waves": "1.2 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 6.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 6.3 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -474,11 +474,11 @@
       "lon": 37.83,
       "title": "Сухумское шоссе (Шесхарис)",
       "category": "traffic",
-      "status": "Движение свободное",
-      "status_code": "ok",
+      "status": "Плотный трафик (6 баллов)",
+      "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Сухумское шоссе свободно. Подъезды к грузовым терминалам порта и цемзаводам без заторов.",
+      "desc": "Очередь грузового транспорта на терминалы Шесхарис и причалы НМТП. Движение в сторону Кабардинки замедлено.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
     {
