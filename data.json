@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-13T02:00:58.186322+03:00",
-  "updated_at_human": "13.12.2026 в 02:00:58 (МСК)",
+  "updated_at_iso": "2026-12-13T02:30:45.054940+03:00",
+  "updated_at_human": "13.12.2026 в 02:30:45 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 11.6,
-    "apparent_temperature": 5.8,
-    "humidity": 75,
+    "temperature": 11.7,
+    "apparent_temperature": 6.0,
+    "humidity": 78,
     "pressure_hpa": 1007,
     "wind_speed": 9.9,
-    "wind_gusts": 24.4,
-    "wind_direction": 156,
+    "wind_gusts": 22.4,
+    "wind_direction": 159,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -110,8 +110,8 @@
   },
   "marine": {
     "water_temp": 12.3,
-    "wave_height_m": 2.16,
-    "wave_period_s": 5.8,
+    "wave_height_m": 2.22,
+    "wave_period_s": 5.9,
     "wave_points": "5+ баллов (Сильный шторм)",
     "port_status": "Рейд временно закрыт",
     "ships_on_roadstead": 16
@@ -459,7 +459,7 @@
       "status_code": "danger",
       "temp_water": null,
       "waves": null,
-      "desc": "Порывы норд-оста на горном перевале достигают 24.4 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
+      "desc": "Порывы норд-оста на горном перевале достигают 22.4 м/с! Опасность опрокидывания пустых фур и парусных прицепов.",
       "source_url": "https://admnvrsk.ru"
     },
     {
