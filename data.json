@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-12T05:00:56.149252+03:00",
-  "updated_at_human": "12.12.2026 в 05:00:56 (МСК)",
+  "updated_at_iso": "2026-12-12T05:30:45.562209+03:00",
+  "updated_at_human": "12.12.2026 в 05:30:45 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": 8.6,
+    "temperature": 8.8,
     "apparent_temperature": 4.5,
-    "humidity": 91,
+    "humidity": 88,
     "pressure_hpa": 1013,
-    "wind_speed": 6.5,
-    "wind_gusts": 13.0,
-    "wind_direction": 170,
+    "wind_speed": 6.9,
+    "wind_gusts": 14.4,
+    "wind_direction": 172,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -102,7 +102,7 @@
     }
   },
   "marine": {
-    "water_temp": 11.9,
+    "water_temp": 12.0,
     "wave_height_m": 1.02,
     "wave_period_s": 4.7,
     "wave_points": "3 балла (Заметное)",
@@ -359,9 +359,9 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.9°C",
+      "temp_water": "+12.0°C",
       "waves": "1.0 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 6.5 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 6.9 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -372,7 +372,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.9°C",
+      "temp_water": "+12.0°C",
       "waves": "1.0 м (3 балла (Заметное))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
@@ -385,7 +385,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.9°C",
+      "temp_water": "+12.0°C",
       "waves": "1.0 м (3 балла (Заметное))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
@@ -398,7 +398,7 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.9°C",
+      "temp_water": "+12.0°C",
       "waves": "1.0 м (3 балла (Заметное))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
@@ -411,9 +411,9 @@
       "category": "beach",
       "status": "Умеренное волнение",
       "status_code": "warning",
-      "temp_water": "+11.9°C",
+      "temp_water": "+12.0°C",
       "waves": "1.0 м (3 балла (Заметное))",
-      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +11.9°C.",
+      "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +12.0°C.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -424,7 +424,7 @@
       "category": "nature",
       "status": "Штатно",
       "status_code": "ok",
-      "temp_water": "+10.4°C",
+      "temp_water": "+10.5°C",
       "waves": "Штиль",
       "desc": "Живописная набережная горного озера, светомузыкальный фонтан, прогулочные зоны.",
       "source_url": "https://t.me/kravchenko_glava_nvrsk"
@@ -461,11 +461,11 @@
       "lon": 37.697,
       "title": "Перевал «Волчьи ворота» (А-146)",
       "category": "traffic",
-      "status": "Трасса свободна",
-      "status_code": "ok",
+      "status": "Боковой ветер",
+      "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (13.0 м/с), покрытие сухое.",
+      "desc": "Порывы ветра на перевале до 14.4 м/с. Движение рабочее, соблюдайте дистанцию на спусках.",
       "source_url": "https://admnvrsk.ru"
     },
     {
