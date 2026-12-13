@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-13T07:30:42.008211+03:00",
-  "updated_at_human": "13.12.2026 в 07:30:42 (МСК)",
+  "updated_at_iso": "2026-12-13T08:00:55.937256+03:00",
+  "updated_at_human": "13.12.2026 в 08:00:55 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": 11.1,
-    "apparent_temperature": 6.2,
-    "humidity": 93,
-    "pressure_hpa": 1007,
-    "wind_speed": 9.5,
+    "temperature": 10.9,
+    "apparent_temperature": 6.5,
+    "humidity": 94,
+    "pressure_hpa": 1008,
+    "wind_speed": 8.4,
     "wind_gusts": 20.4,
-    "wind_direction": 189,
+    "wind_direction": 192,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -103,7 +103,7 @@
   },
   "marine": {
     "water_temp": 12.4,
-    "wave_height_m": 2.12,
+    "wave_height_m": 2.06,
     "wave_period_s": 6.5,
     "wave_points": "5+ баллов (Сильный шторм)",
     "port_status": "Рейд временно закрыт",
@@ -361,7 +361,7 @@
       "status_code": "danger",
       "temp_water": "+12.4°C",
       "waves": "2.1 м (5+ баллов (Сильный шторм))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 9.5 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 8.4 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -461,11 +461,11 @@
       "lon": 37.83,
       "title": "Сухумское шоссе (Шесхарис)",
       "category": "traffic",
-      "status": "Движение свободное",
-      "status_code": "ok",
+      "status": "Плотный трафик (6 баллов)",
+      "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Сухумское шоссе свободно. Подъезды к грузовым терминалам порта и цемзаводам без заторов.",
+      "desc": "Очередь грузового транспорта на терминалы Шесхарис и причалы НМТП. Движение в сторону Кабардинки замедлено.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
     {
