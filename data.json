@@ -1,25 +1,25 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-14T06:30:52.500328+03:00",
-  "updated_at_human": "14.12.2026 в 06:30:52 (МСК)",
+  "updated_at_iso": "2026-12-14T07:01:01.819890+03:00",
+  "updated_at_human": "14.12.2026 в 07:01:01 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
-    "title": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-    "source_name": "Безопасный город / ЕДДС",
-    "source_url": "https://vk.com/wall-116114113_22745",
+    "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+    "source_name": "МЦУ Новороссийск",
+    "source_url": "https://t.me/mtsunvrsk/47507",
     "level": "warning"
   },
   "weather": {
-    "temperature": 0.4,
+    "temperature": 0.5,
     "apparent_temperature": -2.6,
-    "humidity": 80,
+    "humidity": 78,
     "pressure_hpa": 1021,
     "wind_speed": 1.0,
     "wind_gusts": 2.0,
-    "wind_direction": 17,
-    "wind_direction_name": "Северный / СЗ",
+    "wind_direction": 24,
+    "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
       {
@@ -231,6 +231,20 @@
   ],
   "news": [
     {
+      "id": "mtsunvrsk_47507",
+      "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "full_text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "source_name": "МЦУ Новороссийск",
+      "channel_handle": "@mtsunvrsk",
+      "source_url": "https://t.me/mtsunvrsk/47507",
+      "channel_url": "https://t.me/mtsunvrsk",
+      "time_iso": "2026-12-14T03:37:54+00:00",
+      "timestamp": 1797219474,
+      "time_display": "14.12 в 06:37",
+      "category": "city"
+    },
+    {
       "id": "vk_bgnvr_22745",
       "title": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
       "text": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
@@ -243,20 +257,6 @@
       "timestamp": 1797218738,
       "time_display": "14.12 в 06:25",
       "category": "city"
-    },
-    {
-      "id": "kravchenko_glava_nvrsk_17814",
-      "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-      "text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-      "full_text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-      "source_name": "Глава Новороссийска Андрей Кравченко",
-      "channel_handle": "@kravchenko_glava_nvrsk",
-      "source_url": "https://t.me/kravchenko_glava_nvrsk/17814",
-      "channel_url": "https://t.me/kravchenko_glava_nvrsk",
-      "time_iso": "2026-12-14T03:23:21+00:00",
-      "timestamp": 1797218601,
-      "time_display": "14.12 в 06:23",
-      "category": "mayor"
     },
     {
       "id": "vk_bgnvr_22744",
@@ -340,7 +340,7 @@
       "status_code": "ok",
       "temp_water": "+12.6°C",
       "waves": "0.5 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Северный / СЗ 1.0 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 1.0 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
