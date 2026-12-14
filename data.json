@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-14T09:00:57.607334+03:00",
-  "updated_at_human": "14.12.2026 в 09:00:57 (МСК)",
+  "updated_at_iso": "2026-12-14T09:30:50.834849+03:00",
+  "updated_at_human": "14.12.2026 в 09:30:50 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 1.2,
-    "apparent_temperature": -1.9,
-    "humidity": 73,
+    "temperature": 1.6,
+    "apparent_temperature": -1.4,
+    "humidity": 74,
     "pressure_hpa": 1022,
     "wind_speed": 1.0,
-    "wind_gusts": 2.2,
-    "wind_direction": 53,
+    "wind_gusts": 2.5,
+    "wind_direction": 61,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -60,39 +60,39 @@
       },
       {
         "time": "06:00",
-        "wind": 1.2,
+        "wind": 1.1,
         "gust": 2.4,
-        "temp": 0.0
+        "temp": -0.2
       },
       {
         "time": "07:00",
-        "wind": 0.9,
-        "gust": 2.3,
-        "temp": 0.3
+        "wind": 0.8,
+        "gust": 1.9,
+        "temp": 0.1
       },
       {
         "time": "08:00",
-        "wind": 0.9,
-        "gust": 1.9,
-        "temp": 0.8
+        "wind": 0.8,
+        "gust": 1.6,
+        "temp": 0.5
       },
       {
         "time": "09:00",
-        "wind": 1.0,
-        "gust": 2.2,
-        "temp": 1.2
+        "wind": 0.9,
+        "gust": 1.7,
+        "temp": 1.1
       },
       {
         "time": "10:00",
         "wind": 1.2,
-        "gust": 2.8,
-        "temp": 2.4
+        "gust": 2.5,
+        "temp": 2.1
       },
       {
         "time": "11:00",
-        "wind": 1.6,
-        "gust": 3.7,
-        "temp": 4.4
+        "wind": 1.4,
+        "gust": 3.3,
+        "temp": 3.9
       }
     ],
     "tomorrow": {
@@ -101,7 +101,7 @@
       "temp_min": 4,
       "temp_max_str": "+8°",
       "temp_min_str": "+4°C",
-      "wind_max": 2.4,
+      "wind_max": 2.2,
       "wind_gusts_max": 5.0,
       "condition_desc": "Дождь",
       "condition_icon": "🌧️",
@@ -111,7 +111,7 @@
   "marine": {
     "water_temp": 12.6,
     "wave_height_m": 0.46,
-    "wave_period_s": 5.2,
+    "wave_period_s": 5.0,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -431,7 +431,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (2.2 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (2.5 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
