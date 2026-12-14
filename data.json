@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-14T21:30:47.735209+03:00",
-  "updated_at_human": "14.12.2026 в 21:30:47 (МСК)",
+  "updated_at_iso": "2026-12-14T22:01:06.362524+03:00",
+  "updated_at_human": "14.12.2026 в 22:01:06 (МСК)",
   "active_alert": null,
   "weather": {
     "temperature": 6.2,
-    "apparent_temperature": 3.3,
+    "apparent_temperature": 3.2,
     "humidity": 79,
     "pressure_hpa": 1021,
     "wind_speed": 2.5,
-    "wind_gusts": 5.4,
-    "wind_direction": 164,
+    "wind_gusts": 5.3,
+    "wind_direction": 154,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -94,8 +94,8 @@
       "temp_min": 4,
       "temp_max_str": "+8°",
       "temp_min_str": "+4°C",
-      "wind_max": 1.9,
-      "wind_gusts_max": 4.3,
+      "wind_max": 2.0,
+      "wind_gusts_max": 4.7,
       "condition_desc": "Дождь",
       "condition_icon": "🌧️",
       "precip_prob": 35
@@ -110,12 +110,12 @@
     "ships_on_roadstead": 16
   },
   "eco": {
-    "aqi": 46,
-    "pm25": 12,
-    "status": "Умеренный",
-    "level": "ok",
-    "plume_short": "Прижим к Маркотху",
-    "plume_desc": "Морской бриз («моряк») прижимает шлейф выбросов к склонам Маркотхского хребта над Сухумским шоссе.",
+    "aqi": 62,
+    "pm25": 19,
+    "status": "Повышенная запыленность",
+    "level": "warning",
+    "plume_short": "Снос на жилые районы (В / Центр)",
+    "plume_desc": "Юго-восточный ветер направляет шлейф промзоны в сторону жилой застройки Восточного и Центрального районов. Концентрация взвешенных частиц повышена.",
     "station_name": "Экопост «Шесхарис / Пролетарий»"
   },
   "districts": [
@@ -479,7 +479,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (5.4 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (5.3 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -501,11 +501,11 @@
       "lon": 37.822,
       "title": "Экопост «Новоросцемент / Пролетарий»",
       "category": "eco",
-      "status": "AQI 46 (Умеренный)",
-      "status_code": "ok",
+      "status": "AQI 62 (Повышенная запыленность)",
+      "status_code": "warning",
       "temp_water": null,
       "waves": null,
-      "desc": "Морской бриз («моряк») прижимает шлейф выбросов к склонам Маркотхского хребта над Сухумским шоссе.",
+      "desc": "Юго-восточный ветер направляет шлейф промзоны в сторону жилой застройки Восточного и Центрального районов. Концентрация взвешенных частиц повышена.",
       "source_url": "https://admnvrsk.ru"
     }
   ],
