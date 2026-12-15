@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-15T05:00:56.936277+03:00",
-  "updated_at_human": "15.12.2026 в 05:00:56 (МСК)",
+  "updated_at_iso": "2026-12-15T05:30:45.611079+03:00",
+  "updated_at_human": "15.12.2026 в 05:30:45 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": 5.0,
-    "apparent_temperature": 2.6,
-    "humidity": 86,
+    "temperature": 4.8,
+    "apparent_temperature": 2.4,
+    "humidity": 87,
     "pressure_hpa": 1020,
     "wind_speed": 1.5,
     "wind_gusts": 3.0,
-    "wind_direction": 53,
+    "wind_direction": 42,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
