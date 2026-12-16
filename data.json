@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-16T12:30:47.826921+03:00",
-  "updated_at_human": "16.12.2026 в 12:30:47 (МСК)",
+  "updated_at_iso": "2026-12-16T13:01:00.159125+03:00",
+  "updated_at_human": "16.12.2026 в 13:01:00 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 0.4,
-    "apparent_temperature": -5.0,
-    "humidity": 78,
+    "temperature": 0.3,
+    "apparent_temperature": -5.1,
+    "humidity": 77,
     "pressure_hpa": 1024,
     "wind_speed": 5.5,
     "wind_gusts": 11.4,
-    "wind_direction": 348,
+    "wind_direction": 346,
     "wind_direction_name": "Северный / СЗ",
     "bora_risk": "Низкий",
     "hourly": [
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 12.4,
-    "wave_height_m": 0.62,
+    "wave_height_m": 0.6,
     "wave_period_s": 4.8,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
