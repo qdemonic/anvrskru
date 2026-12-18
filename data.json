@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-18T19:00:59.159027+03:00",
-  "updated_at_human": "18.12.2026 в 19:00:59 (МСК)",
+  "updated_at_iso": "2026-12-18T19:30:48.863113+03:00",
+  "updated_at_human": "18.12.2026 в 19:30:48 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,14 +12,14 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 4.2,
-    "apparent_temperature": 1.6,
-    "humidity": 75,
-    "pressure_hpa": 1030,
-    "wind_speed": 1.0,
-    "wind_gusts": 1.9,
-    "wind_direction": 107,
-    "wind_direction_name": "В (Восточный)",
+    "temperature": 3.0,
+    "apparent_temperature": -0.0,
+    "humidity": 68,
+    "pressure_hpa": 1031,
+    "wind_speed": 1.1,
+    "wind_gusts": 2.2,
+    "wind_direction": 52,
+    "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
       {
@@ -98,11 +98,11 @@
     "tomorrow": {
       "date": "2026-12-19",
       "temp_max": 9,
-      "temp_min": 5,
+      "temp_min": 4,
       "temp_max_str": "+9°",
-      "temp_min_str": "+5°C",
-      "wind_max": 5.8,
-      "wind_gusts_max": 11.9,
+      "temp_min_str": "+4°C",
+      "wind_max": 5.6,
+      "wind_gusts_max": 11.6,
       "condition_desc": "Пасмурно",
       "condition_icon": "☁️",
       "precip_prob": 0
@@ -368,7 +368,7 @@
       "status_code": "ok",
       "temp_water": "+12.3°C",
       "waves": "0.2 м (1 балл (Спокойное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер В (Восточный) 1.0 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 1.1 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -472,7 +472,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (1.9 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (2.2 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
