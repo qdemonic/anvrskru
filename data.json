@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-19T09:01:20.754862+03:00",
-  "updated_at_human": "19.12.2026 в 09:01:20 (МСК)",
+  "updated_at_iso": "2026-12-19T09:30:48.195854+03:00",
+  "updated_at_human": "19.12.2026 в 09:30:48 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 6.3,
-    "apparent_temperature": 2.8,
-    "humidity": 78,
+    "temperature": 7.0,
+    "apparent_temperature": 3.0,
+    "humidity": 73,
     "pressure_hpa": 1027,
-    "wind_speed": 3.6,
-    "wind_gusts": 7.2,
-    "wind_direction": 159,
+    "wind_speed": 4.5,
+    "wind_gusts": 9.7,
+    "wind_direction": 160,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -60,38 +60,38 @@
       },
       {
         "time": "06:00",
-        "wind": 3.3,
+        "wind": 4.1,
         "gust": 6.5,
-        "temp": 5.5
+        "temp": 6.0
       },
       {
         "time": "07:00",
-        "wind": 3.3,
-        "gust": 6.6,
-        "temp": 5.5
+        "wind": 3.8,
+        "gust": 7.6,
+        "temp": 6.0
       },
       {
         "time": "08:00",
-        "wind": 3.2,
-        "gust": 6.4,
-        "temp": 5.6
+        "wind": 3.6,
+        "gust": 7.3,
+        "temp": 5.8
       },
       {
         "time": "09:00",
-        "wind": 3.6,
-        "gust": 7.2,
-        "temp": 6.3
+        "wind": 4.0,
+        "gust": 7.7,
+        "temp": 6.5
       },
       {
         "time": "10:00",
-        "wind": 4.7,
-        "gust": 9.2,
-        "temp": 7.5
+        "wind": 5.0,
+        "gust": 9.7,
+        "temp": 7.6
       },
       {
         "time": "11:00",
-        "wind": 5.4,
-        "gust": 11.0,
+        "wind": 5.9,
+        "gust": 11.7,
         "temp": 8.2
       }
     ],
@@ -101,8 +101,8 @@
       "temp_min": 8,
       "temp_max_str": "+12°",
       "temp_min_str": "+8°C",
-      "wind_max": 4.5,
-      "wind_gusts_max": 9.2,
+      "wind_max": 4.6,
+      "wind_gusts_max": 9.3,
       "condition_desc": "Дождь",
       "condition_icon": "🌧️",
       "precip_prob": 8
@@ -110,8 +110,8 @@
   },
   "marine": {
     "water_temp": 12.2,
-    "wave_height_m": 0.66,
-    "wave_period_s": 3.7,
+    "wave_height_m": 0.68,
+    "wave_period_s": 3.8,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -312,7 +312,7 @@
       "status_code": "ok",
       "temp_water": "+12.2°C",
       "waves": "0.7 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 3.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 4.5 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -403,7 +403,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (7.2 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (9.7 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
