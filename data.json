@@ -1,24 +1,24 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-20T11:00:58.373012+03:00",
-  "updated_at_human": "20.12.2026 в 11:00:58 (МСК)",
+  "updated_at_iso": "2026-12-20T11:30:49.631411+03:00",
+  "updated_at_human": "20.12.2026 в 11:30:49 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
-    "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-    "source_name": "МЦУ Новороссийск",
-    "source_url": "https://t.me/mtsunvrsk/47627",
+    "title": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+    "source_name": "Безопасный город / ЕДДС",
+    "source_url": "https://vk.com/wall-116114113_22796",
     "level": "warning"
   },
   "weather": {
-    "temperature": 10.9,
+    "temperature": 11.2,
     "apparent_temperature": 7.7,
-    "humidity": 76,
+    "humidity": 73,
     "pressure_hpa": 1024,
-    "wind_speed": 4.6,
-    "wind_gusts": 9.4,
-    "wind_direction": 156,
+    "wind_speed": 5.0,
+    "wind_gusts": 10.9,
+    "wind_direction": 157,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -111,7 +111,7 @@
   "marine": {
     "water_temp": 12.1,
     "wave_height_m": 0.66,
-    "wave_period_s": 3.7,
+    "wave_period_s": 3.6,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -231,6 +231,20 @@
   ],
   "news": [
     {
+      "id": "vk_bgnvr_22796",
+      "title": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "text": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "full_text": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "source_name": "Безопасный город / ЕДДС",
+      "channel_handle": "@bgnvr (ВКонтакте)",
+      "source_url": "https://vk.com/wall-116114113_22796",
+      "channel_url": "https://vk.com/bgnvr",
+      "time_iso": "2026-12-20T11:03:44+03:00",
+      "timestamp": 1797753824,
+      "time_display": "20.12 в 11:03",
+      "category": "city"
+    },
+    {
       "id": "mtsunvrsk_47627",
       "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
       "text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
@@ -313,20 +327,6 @@
       "timestamp": 1797669008,
       "time_display": "19.12 в 11:30",
       "category": "utilities"
-    },
-    {
-      "id": "vk_bgnvr_22791",
-      "title": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-      "text": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-      "full_text": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-      "source_name": "Безопасный город / ЕДДС",
-      "channel_handle": "@bgnvr (ВКонтакте)",
-      "source_url": "https://vk.com/wall-116114113_22791",
-      "channel_url": "https://vk.com/bgnvr",
-      "time_iso": "2026-12-19T08:03:20+03:00",
-      "timestamp": 1797656600,
-      "time_display": "19.12 в 08:03",
-      "category": "city"
     }
   ],
   "map_markers": [
@@ -340,7 +340,7 @@
       "status_code": "ok",
       "temp_water": "+12.1°C",
       "waves": "0.7 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 4.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 5.0 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -431,7 +431,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (9.4 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (10.9 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
