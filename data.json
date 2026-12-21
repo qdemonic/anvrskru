@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-21T12:30:52.508864+03:00",
-  "updated_at_human": "21.12.2026 в 12:30:52 (МСК)",
+  "updated_at_iso": "2026-12-21T13:00:59.711035+03:00",
+  "updated_at_human": "21.12.2026 в 13:00:59 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 12.4,
-    "apparent_temperature": 9.9,
-    "humidity": 64,
+    "temperature": 12.5,
+    "apparent_temperature": 9.8,
+    "humidity": 62,
     "pressure_hpa": 1025,
     "wind_speed": 3.0,
-    "wind_gusts": 6.1,
-    "wind_direction": 156,
+    "wind_gusts": 6.4,
+    "wind_direction": 152,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -78,19 +78,19 @@
       },
       {
         "time": "09:00",
-        "wind": 2.4,
+        "wind": 2.6,
         "gust": 5.1,
-        "temp": 11.2
+        "temp": 11.4
       },
       {
         "time": "10:00",
-        "wind": 2.5,
-        "gust": 5.5,
-        "temp": 11.8
+        "wind": 2.6,
+        "gust": 5.6,
+        "temp": 11.9
       },
       {
         "time": "11:00",
-        "wind": 2.7,
+        "wind": 2.9,
         "gust": 6.0,
         "temp": 12.2
       }
@@ -101,7 +101,7 @@
       "temp_min": 7,
       "temp_max_str": "+16°",
       "temp_min_str": "+7°C",
-      "wind_max": 3.8,
+      "wind_max": 4.0,
       "wind_gusts_max": 7.7,
       "condition_desc": "Пасмурно",
       "condition_icon": "☁️",
@@ -110,9 +110,9 @@
   },
   "marine": {
     "water_temp": 12.2,
-    "wave_height_m": 0.76,
+    "wave_height_m": 0.74,
     "wave_period_s": 4.4,
-    "wave_points": "3 балла (Заметное)",
+    "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
   },
@@ -381,7 +381,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.2°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 3.0 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -394,7 +394,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.2°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
@@ -407,7 +407,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.2°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -420,7 +420,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.2°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -433,7 +433,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.2°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.7 м (2 балла (Умеренное))",
       "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +12.2°C.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -512,7 +512,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (6.1 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (6.4 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
