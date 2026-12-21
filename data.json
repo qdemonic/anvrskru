@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-21T10:30:53.348509+03:00",
-  "updated_at_human": "21.12.2026 в 10:30:53 (МСК)",
+  "updated_at_iso": "2026-12-21T10:57:39.176130+03:00",
+  "updated_at_human": "21.12.2026 в 10:57:39 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 12.0,
-    "apparent_temperature": 9.4,
-    "humidity": 61,
+    "temperature": 12.1,
+    "apparent_temperature": 9.5,
+    "humidity": 62,
     "pressure_hpa": 1026,
-    "wind_speed": 2.6,
+    "wind_speed": 2.7,
     "wind_gusts": 6.0,
-    "wind_direction": 159,
+    "wind_direction": 158,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 12.2,
-    "wave_height_m": 0.78,
+    "wave_height_m": 0.76,
     "wave_period_s": 4.4,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
@@ -230,6 +230,20 @@
     }
   ],
   "news": [
+    {
+      "id": "vk_bgnvr_22802",
+      "title": "Аварийное энергоснабжения тер.Цемдолина, район ул.Золотая Рыбка. Причина: работы РОСТЭК в РП 21, ремонт КЛ 6 кВ, до 18:00.",
+      "text": "Аварийное энергоснабжения тер.Цемдолина, район ул.Золотая Рыбка. Причина: работы РОСТЭК в РП 21, ремонт КЛ 6 кВ, до 18:00.",
+      "full_text": "Аварийное энергоснабжения тер.Цемдолина, район ул.Золотая Рыбка. Причина: работы РОСТЭК в РП 21, ремонт КЛ 6 кВ, до 18:00.",
+      "source_name": "Безопасный город / ЕДДС",
+      "channel_handle": "@bgnvr (ВКонтакте)",
+      "source_url": "https://vk.com/wall-116114113_22802",
+      "channel_url": "https://vk.com/bgnvr",
+      "time_iso": "2026-12-21T10:50:06+03:00",
+      "timestamp": 1797839406,
+      "time_display": "21.12 в 10:50",
+      "category": "utilities"
+    },
     {
       "id": "mtsunvrsk_47639",
       "title": "Внимание! Это важно знать всем детям!",
@@ -368,7 +382,7 @@
       "status_code": "ok",
       "temp_water": "+12.2°C",
       "waves": "0.8 м (3 балла (Заметное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 2.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 2.7 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -435,6 +449,19 @@
       "waves": "Штиль",
       "desc": "Живописная набережная горного озера, светомузыкальный фонтан, прогулочные зоны.",
       "source_url": "https://t.me/kravchenko_glava_nvrsk"
+    },
+    {
+      "id": "util_цемдолин_vk_bgnvr_22802",
+      "lat": 44.75,
+      "lon": 37.71,
+      "title": "⚠️ Цемдолина",
+      "category": "utility",
+      "status": "Аварийные работы",
+      "status_code": "danger",
+      "temp_water": null,
+      "waves": null,
+      "desc": "Аварийное энергоснабжения тер.Цемдолина, район ул.Золотая Рыбка. Причина: работы РОСТЭК в РП 21, ремонт КЛ 6 кВ, до 18:00.",
+      "source_url": "https://vk.com/wall-116114113_22802"
     },
     {
       "id": "util_героев десантников_vk_bgnvr_22800",
