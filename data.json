@@ -1,16 +1,16 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-22T14:30:49.503526+03:00",
-  "updated_at_human": "22.12.2026 в 14:30:49 (МСК)",
+  "updated_at_iso": "2026-12-22T15:01:05.593870+03:00",
+  "updated_at_human": "22.12.2026 в 15:01:05 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": 15.3,
-    "apparent_temperature": 11.9,
-    "humidity": 36,
+    "temperature": 14.9,
+    "apparent_temperature": 11.5,
+    "humidity": 40,
     "pressure_hpa": 1020,
-    "wind_speed": 2.6,
-    "wind_gusts": 6.4,
+    "wind_speed": 2.9,
+    "wind_gusts": 5.9,
     "wind_direction": 31,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
@@ -94,8 +94,8 @@
       "temp_min": 8,
       "temp_max_str": "+14°",
       "temp_min_str": "+8°C",
-      "wind_max": 4.8,
-      "wind_gusts_max": 9.7,
+      "wind_max": 5.0,
+      "wind_gusts_max": 10.0,
       "condition_desc": "Пасмурно",
       "condition_icon": "☁️",
       "precip_prob": 0
@@ -104,7 +104,7 @@
   "marine": {
     "water_temp": 12.4,
     "wave_height_m": 0.3,
-    "wave_period_s": 4.6,
+    "wave_period_s": 4.7,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -361,7 +361,7 @@
       "status_code": "ok",
       "temp_water": "+12.4°C",
       "waves": "0.3 м (2 балла (Умеренное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 2.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 2.9 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -452,7 +452,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (6.4 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (5.9 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
