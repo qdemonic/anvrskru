@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-25T20:01:00.641113+03:00",
-  "updated_at_human": "25.12.2026 в 20:01:00 (МСК)",
+  "updated_at_iso": "2026-12-25T20:30:52.889121+03:00",
+  "updated_at_human": "25.12.2026 в 20:30:52 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,14 +12,14 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 13.5,
-    "apparent_temperature": 12.6,
-    "humidity": 68,
+    "temperature": 14.0,
+    "apparent_temperature": 13.1,
+    "humidity": 64,
     "pressure_hpa": 1014,
-    "wind_speed": 0.7,
-    "wind_gusts": 1.9,
-    "wind_direction": 117,
-    "wind_direction_name": "В (Восточный)",
+    "wind_speed": 0.6,
+    "wind_gusts": 1.8,
+    "wind_direction": 59,
+    "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
       {
@@ -110,8 +110,8 @@
   },
   "marine": {
     "water_temp": 12.1,
-    "wave_height_m": 1.3,
-    "wave_period_s": 6.8,
+    "wave_height_m": 1.28,
+    "wave_period_s": 6.7,
     "wave_points": "4 балла (Штормовое)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -382,7 +382,7 @@
       "status_code": "warning",
       "temp_water": "+12.1°C",
       "waves": "1.3 м (4 балла (Штормовое))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер В (Восточный) 0.7 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 0.6 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -486,7 +486,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (1.9 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (1.8 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
