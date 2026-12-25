@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-25T19:30:50.051206+03:00",
-  "updated_at_human": "25.12.2026 в 19:30:50 (МСК)",
+  "updated_at_iso": "2026-12-25T20:01:00.641113+03:00",
+  "updated_at_human": "25.12.2026 в 20:01:00 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,15 +12,15 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 13.3,
-    "apparent_temperature": 12.4,
-    "humidity": 70,
+    "temperature": 13.5,
+    "apparent_temperature": 12.6,
+    "humidity": 68,
     "pressure_hpa": 1014,
     "wind_speed": 0.7,
     "wind_gusts": 1.9,
-    "wind_direction": 135,
-    "wind_direction_name": "Ю / ЮЗ («Моряк»)",
-    "bora_risk": "Штиль / влажный",
+    "wind_direction": 117,
+    "wind_direction_name": "В (Восточный)",
+    "bora_risk": "Низкий",
     "hourly": [
       {
         "time": "00:00",
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 12.1,
-    "wave_height_m": 1.34,
+    "wave_height_m": 1.3,
     "wave_period_s": 6.8,
     "wave_points": "4 балла (Штормовое)",
     "port_status": "Открыт для захода",
@@ -382,7 +382,7 @@
       "status_code": "warning",
       "temp_water": "+12.1°C",
       "waves": "1.3 м (4 балла (Штормовое))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 0.7 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер В (Восточный) 0.7 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -495,11 +495,11 @@
       "lon": 37.83,
       "title": "Сухумское шоссе (Шесхарис)",
       "category": "traffic",
-      "status": "Плотный трафик (6 баллов)",
-      "status_code": "warning",
+      "status": "Движение свободное",
+      "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Очередь грузового транспорта на терминалы Шесхарис и причалы НМТП. Движение в сторону Кабардинки замедлено.",
+      "desc": "Сухумское шоссе свободно. Подъезды к грузовым терминалам порта и цемзаводам без заторов.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
     {
