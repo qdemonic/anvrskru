@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-25T14:01:00.756739+03:00",
-  "updated_at_human": "25.12.2026 в 14:01:00 (МСК)",
+  "updated_at_iso": "2026-12-25T14:30:47.749176+03:00",
+  "updated_at_human": "25.12.2026 в 14:30:47 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,15 +12,15 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 15.0,
-    "apparent_temperature": 13.9,
+    "temperature": 15.1,
+    "apparent_temperature": 14.1,
     "humidity": 57,
     "pressure_hpa": 1013,
-    "wind_speed": 0.6,
-    "wind_gusts": 4.3,
-    "wind_direction": 252,
-    "wind_direction_name": "ЮЗ / Западный",
-    "bora_risk": "Низкий",
+    "wind_speed": 0.3,
+    "wind_gusts": 3.6,
+    "wind_direction": 135,
+    "wind_direction_name": "Ю / ЮЗ («Моряк»)",
+    "bora_risk": "Штиль / влажный",
     "hourly": [
       {
         "time": "00:00",
@@ -110,8 +110,8 @@
   },
   "marine": {
     "water_temp": 12.2,
-    "wave_height_m": 1.62,
-    "wave_period_s": 6.7,
+    "wave_height_m": 1.64,
+    "wave_period_s": 6.8,
     "wave_points": "4 балла (Штормовое)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -382,7 +382,7 @@
       "status_code": "danger",
       "temp_water": "+12.2°C",
       "waves": "1.6 м (4 балла (Штормовое))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер ЮЗ / Западный 0.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 0.3 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -473,7 +473,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (4.3 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (3.6 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
