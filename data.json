@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-28T01:00:58.004469+03:00",
-  "updated_at_human": "28.12.2026 в 01:00:58 (МСК)",
+  "updated_at_iso": "2026-12-28T01:31:06.185516+03:00",
+  "updated_at_human": "28.12.2026 в 01:31:06 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,9 +12,9 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 9.3,
-    "apparent_temperature": 6.4,
-    "humidity": 78,
+    "temperature": 9.4,
+    "apparent_temperature": 6.5,
+    "humidity": 79,
     "pressure_hpa": 1014,
     "wind_speed": 3.5,
     "wind_gusts": 6.7,
@@ -24,85 +24,85 @@
     "hourly": [
       {
         "time": "00:00",
-        "wind": 3.3,
-        "gust": 6.5,
-        "temp": 9.4
-      },
-      {
-        "time": "01:00",
-        "wind": 3.5,
-        "gust": 6.7,
+        "wind": 3.1,
+        "gust": 6.2,
         "temp": 9.3
       },
       {
+        "time": "01:00",
+        "wind": 3.4,
+        "gust": 6.5,
+        "temp": 9.2
+      },
+      {
         "time": "02:00",
+        "wind": 3.5,
+        "gust": 6.7,
+        "temp": 9.5
+      },
+      {
+        "time": "03:00",
         "wind": 3.6,
         "gust": 6.9,
         "temp": 9.3
       },
       {
-        "time": "03:00",
-        "wind": 3.7,
-        "gust": 7.0,
-        "temp": 9.3
-      },
-      {
         "time": "04:00",
         "wind": 3.8,
-        "gust": 7.3,
+        "gust": 7.4,
         "temp": 9.3
       },
       {
         "time": "05:00",
-        "wind": 4.0,
-        "gust": 7.6,
+        "wind": 3.9,
+        "gust": 7.5,
         "temp": 8.9
       },
       {
         "time": "06:00",
         "wind": 4.0,
-        "gust": 7.7,
-        "temp": 9.0
+        "gust": 7.8,
+        "temp": 8.8
       },
       {
         "time": "07:00",
-        "wind": 4.1,
-        "gust": 8.0,
-        "temp": 9.1
+        "wind": 4.3,
+        "gust": 8.2,
+        "temp": 8.9
       },
       {
         "time": "08:00",
-        "wind": 4.0,
-        "gust": 8.0,
-        "temp": 9.2
+        "wind": 4.1,
+        "gust": 8.2,
+        "temp": 8.9
       },
       {
         "time": "09:00",
         "wind": 3.8,
-        "gust": 7.7,
-        "temp": 9.5
+        "gust": 7.8,
+        "temp": 9.3
       },
       {
         "time": "10:00",
-        "wind": 3.8,
-        "gust": 7.4,
-        "temp": 10.4
+        "wind": 3.7,
+        "gust": 7.5,
+        "temp": 10.2
       },
       {
         "time": "11:00",
         "wind": 3.8,
         "gust": 7.5,
-        "temp": 11.4
+        "temp": 11.3
       }
     ],
     "tomorrow": {
       "date": "2026-12-29",
       "temp_max": 10,
-      "temp_min": 6,
+      "temp_min": 7,
       "temp_max_str": "+10°",
-      "temp_min_str": "+6°C",
-      "wind_max": 3.0,
-      "wind_gusts_max": 6.1,
+      "temp_min_str": "+7°C",
+      "wind_max": 3.4,
+      "wind_gusts_max": 7.1,
       "condition_desc": "Дождь",
       "condition_icon": "🌧️",
       "precip_prob": 75
@@ -111,7 +111,7 @@
   "marine": {
     "water_temp": 12.1,
     "wave_height_m": 0.18,
-    "wave_period_s": 4.0,
+    "wave_period_s": 3.9,
     "wave_points": "1 балл (Спокойное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
