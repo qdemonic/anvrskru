@@ -1,24 +1,24 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-27T15:31:07.898676+03:00",
-  "updated_at_human": "27.12.2026 в 15:31:07 (МСК)",
+  "updated_at_iso": "2026-12-27T16:00:57.818389+03:00",
+  "updated_at_human": "27.12.2026 в 16:00:57 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
     "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-    "source_name": "МЦУ Новороссийск",
-    "source_url": "https://t.me/mtsunvrsk/47761",
+    "source_name": "Глава Новороссийска Андрей Кравченко",
+    "source_url": "https://t.me/kravchenko_glava_nvrsk/18000",
     "level": "warning"
   },
   "weather": {
-    "temperature": 10.0,
-    "apparent_temperature": 8.2,
-    "humidity": 89,
+    "temperature": 9.9,
+    "apparent_temperature": 8.3,
+    "humidity": 90,
     "pressure_hpa": 1017,
-    "wind_speed": 2.6,
+    "wind_speed": 2.4,
     "wind_gusts": 5.7,
-    "wind_direction": 169,
+    "wind_direction": 165,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -315,18 +315,18 @@
       "category": "city"
     },
     {
-      "id": "mtsunvrsk_47761",
+      "id": "kravchenko_glava_nvrsk_18000",
       "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
       "text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
       "full_text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
-      "source_name": "МЦУ Новороссийск",
-      "channel_handle": "@mtsunvrsk",
-      "source_url": "https://t.me/mtsunvrsk/47761",
-      "channel_url": "https://t.me/mtsunvrsk",
-      "time_iso": "2026-12-27T06:55:30+00:00",
-      "timestamp": 1798354530,
-      "time_display": "27.12 в 09:55",
-      "category": "city"
+      "source_name": "Глава Новороссийска Андрей Кравченко",
+      "channel_handle": "@kravchenko_glava_nvrsk",
+      "source_url": "https://t.me/kravchenko_glava_nvrsk/18000",
+      "channel_url": "https://t.me/kravchenko_glava_nvrsk",
+      "time_iso": "2026-12-27T06:53:38+00:00",
+      "timestamp": 1798354418,
+      "time_display": "27.12 в 09:53",
+      "category": "mayor"
     },
     {
       "id": "vk_bgnvr_22853",
@@ -368,7 +368,7 @@
       "status_code": "ok",
       "temp_water": "+12.2°C",
       "waves": "0.2 м (1 балл (Спокойное))",
-      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 2.6 м/с. Спасательный пост дежурит.",
+      "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 2.4 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
     {
