@@ -1,20 +1,20 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-28T06:01:01.497673+03:00",
-  "updated_at_human": "28.12.2026 в 06:01:01 (МСК)",
+  "updated_at_iso": "2026-12-28T06:30:49.671856+03:00",
+  "updated_at_human": "28.12.2026 в 06:30:49 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
-    "title": "&#128483;ОТМЕНА СИГНАЛА «Атака БПЛА».",
-    "source_name": "Безопасный город / ЕДДС",
-    "source_url": "https://vk.com/wall-116114113_22864",
+    "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+    "source_name": "МЦУ Новороссийск",
+    "source_url": "https://t.me/mtsunvrsk/47774",
     "level": "warning"
   },
   "weather": {
-    "temperature": 8.4,
-    "apparent_temperature": 5.0,
-    "humidity": 75,
+    "temperature": 8.5,
+    "apparent_temperature": 4.9,
+    "humidity": 73,
     "pressure_hpa": 1011,
     "wind_speed": 4.0,
     "wind_gusts": 7.9,
@@ -105,7 +105,7 @@
       "wind_gusts_max": 6.9,
       "condition_desc": "Дождь",
       "condition_icon": "🌧️",
-      "precip_prob": 75
+      "precip_prob": 60
     }
   },
   "marine": {
@@ -231,16 +231,44 @@
   ],
   "news": [
     {
-      "id": "vk_bgnvr_22864",
-      "title": "&#128483;ОТМЕНА СИГНАЛА «Атака БПЛА».",
-      "text": "&#128483;ОТМЕНА СИГНАЛА «Атака БПЛА». &#10071;&#65039; УГРОЗА применения беспилотников сохраняется!",
-      "full_text": "&#128483;ОТМЕНА СИГНАЛА «Атака БПЛА». &#10071;&#65039; УГРОЗА применения беспилотников сохраняется!",
+      "id": "mtsunvrsk_47774",
+      "title": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "full_text": "🗣 ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "source_name": "МЦУ Новороссийск",
+      "channel_handle": "@mtsunvrsk",
+      "source_url": "https://t.me/mtsunvrsk/47774",
+      "channel_url": "https://t.me/mtsunvrsk",
+      "time_iso": "2026-12-28T03:27:34+00:00",
+      "timestamp": 1798428454,
+      "time_display": "28.12 в 06:27",
+      "category": "city"
+    },
+    {
+      "id": "vk_bgnvr_22865",
+      "title": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "text": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
+      "full_text": "&#128483; ОТМЕНА СИГНАЛА «Угроза применения БПЛА»",
       "source_name": "Безопасный город / ЕДДС",
       "channel_handle": "@bgnvr (ВКонтакте)",
-      "source_url": "https://vk.com/wall-116114113_22864",
+      "source_url": "https://vk.com/wall-116114113_22865",
       "channel_url": "https://vk.com/bgnvr",
-      "time_iso": "2026-12-27T23:44:20+03:00",
-      "timestamp": 1798404260,
+      "time_iso": "2026-12-28T06:24:18+03:00",
+      "timestamp": 1798428258,
+      "time_display": "28.12 в 06:24",
+      "category": "city"
+    },
+    {
+      "id": "mtsunvrsk_47773",
+      "title": "🗣ОТМЕНА СИГНАЛА «Атака БПЛА».",
+      "text": "🗣ОТМЕНА СИГНАЛА «Атака БПЛА». ❗️УГРОЗА применения беспилотников сохраняется!",
+      "full_text": "🗣ОТМЕНА СИГНАЛА «Атака БПЛА». ❗️УГРОЗА применения беспилотников сохраняется!",
+      "source_name": "МЦУ Новороссийск",
+      "channel_handle": "@mtsunvrsk",
+      "source_url": "https://t.me/mtsunvrsk/47773",
+      "channel_url": "https://t.me/mtsunvrsk",
+      "time_iso": "2026-12-27T20:44:17+00:00",
+      "timestamp": 1798404257,
       "time_display": "27.12 в 23:44",
       "category": "city"
     },
