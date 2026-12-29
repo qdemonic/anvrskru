@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-30T00:00:58.866270+03:00",
-  "updated_at_human": "30.12.2026 в 00:00:58 (МСК)",
+  "updated_at_iso": "2026-12-30T00:30:51.861091+03:00",
+  "updated_at_human": "30.12.2026 в 00:30:51 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 7.3,
-    "apparent_temperature": 5.8,
-    "humidity": 87,
+    "temperature": 7.4,
+    "apparent_temperature": 6.0,
+    "humidity": 88,
     "pressure_hpa": 1015,
     "wind_speed": 0.6,
-    "wind_gusts": 1.6,
-    "wind_direction": 135,
+    "wind_gusts": 1.7,
+    "wind_direction": 141,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -105,12 +105,12 @@
       "wind_gusts_max": 3.8,
       "condition_desc": "Малооблачно",
       "condition_icon": "🌤️",
-      "precip_prob": 3
+      "precip_prob": 0
     }
   },
   "marine": {
     "water_temp": 12.1,
-    "wave_height_m": 0.46,
+    "wave_height_m": 0.48,
     "wave_period_s": 4.5,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
@@ -459,7 +459,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (1.6 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (1.7 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
