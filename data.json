@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-29T19:30:50.780171+03:00",
-  "updated_at_human": "29.12.2026 в 19:30:50 (МСК)",
+  "updated_at_iso": "2026-12-29T20:01:12.509416+03:00",
+  "updated_at_human": "29.12.2026 в 20:01:12 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -13,12 +13,12 @@
   },
   "weather": {
     "temperature": 7.1,
-    "apparent_temperature": 5.3,
+    "apparent_temperature": 5.4,
     "humidity": 87,
-    "pressure_hpa": 1015,
+    "pressure_hpa": 1014,
     "wind_speed": 1.1,
-    "wind_gusts": 2.3,
-    "wind_direction": 27,
+    "wind_gusts": 2.2,
+    "wind_direction": 34,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -98,11 +98,11 @@
     "tomorrow": {
       "date": "2026-12-30",
       "temp_max": 8,
-      "temp_min": 2,
+      "temp_min": 3,
       "temp_max_str": "+8°",
-      "temp_min_str": "+2°C",
-      "wind_max": 4.1,
-      "wind_gusts_max": 8.5,
+      "temp_min_str": "+3°C",
+      "wind_max": 4.0,
+      "wind_gusts_max": 8.3,
       "condition_desc": "Дождь",
       "condition_icon": "🌧️",
       "precip_prob": 93
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 12.1,
-    "wave_height_m": 0.28,
+    "wave_height_m": 0.3,
     "wave_period_s": 4.2,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
@@ -459,7 +459,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (2.3 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (2.2 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
@@ -468,11 +468,11 @@
       "lon": 37.83,
       "title": "Сухумское шоссе (Шесхарис)",
       "category": "traffic",
-      "status": "Плотный трафик (6 баллов)",
-      "status_code": "warning",
+      "status": "Движение свободное",
+      "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Очередь грузового транспорта на терминалы Шесхарис и причалы НМТП. Движение в сторону Кабардинки замедлено.",
+      "desc": "Сухумское шоссе свободно. Подъезды к грузовым терминалам порта и цемзаводам без заторов.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
     {
