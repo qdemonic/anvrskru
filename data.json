@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-30T04:42:56.483395+03:00",
-  "updated_at_human": "30.12.2026 в 04:42:56 (МСК)",
+  "updated_at_iso": "2026-12-30T05:01:10.060246+03:00",
+  "updated_at_human": "30.12.2026 в 05:01:10 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 7.5,
-    "apparent_temperature": 5.7,
-    "humidity": 91,
+    "temperature": 7.6,
+    "apparent_temperature": 5.8,
+    "humidity": 92,
     "pressure_hpa": 1016,
     "wind_speed": 1.6,
     "wind_gusts": 5.4,
-    "wind_direction": 162,
+    "wind_direction": 169,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
