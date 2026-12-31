@@ -1,17 +1,17 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-31T17:30:48.073351+03:00",
-  "updated_at_human": "31.12.2026 в 17:30:48 (МСК)",
+  "updated_at_iso": "2026-12-31T18:01:02.489441+03:00",
+  "updated_at_human": "31.12.2026 в 18:01:02 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": 5.4,
-    "apparent_temperature": 2.5,
-    "humidity": 76,
+    "temperature": 4.8,
+    "apparent_temperature": 1.9,
+    "humidity": 78,
     "pressure_hpa": 1025,
     "wind_speed": 1.9,
     "wind_gusts": 4.1,
-    "wind_direction": 35,
+    "wind_direction": 28,
     "wind_direction_name": "СВ (Норд-Ост / Маркотх)",
     "bora_risk": "Низкий",
     "hourly": [
@@ -103,8 +103,8 @@
   },
   "marine": {
     "water_temp": 12.0,
-    "wave_height_m": 0.36,
-    "wave_period_s": 5.0,
+    "wave_height_m": 0.34,
+    "wave_period_s": 4.9,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
@@ -360,7 +360,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.0°C",
-      "waves": "0.4 м (2 балла (Умеренное))",
+      "waves": "0.3 м (2 балла (Умеренное))",
       "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер СВ (Норд-Ост / Маркотх) 1.9 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -373,7 +373,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.0°C",
-      "waves": "0.4 м (2 балла (Умеренное))",
+      "waves": "0.3 м (2 балла (Умеренное))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
@@ -386,7 +386,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.0°C",
-      "waves": "0.4 м (2 балла (Умеренное))",
+      "waves": "0.3 м (2 балла (Умеренное))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -399,7 +399,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.0°C",
-      "waves": "0.4 м (2 балла (Умеренное))",
+      "waves": "0.3 м (2 балла (Умеренное))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -412,7 +412,7 @@
       "status": "Открыт / Штиль",
       "status_code": "ok",
       "temp_water": "+12.0°C",
-      "waves": "0.4 м (2 балла (Умеренное))",
+      "waves": "0.3 м (2 балла (Умеренное))",
       "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +12.0°C.",
       "source_url": "https://admnvrsk.ru"
     },
