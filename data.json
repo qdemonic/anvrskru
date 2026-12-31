@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-31T04:01:00.145208+03:00",
-  "updated_at_human": "31.12.2026 в 04:01:00 (МСК)",
+  "updated_at_iso": "2026-12-31T04:30:49.804900+03:00",
+  "updated_at_human": "31.12.2026 в 04:30:49 (МСК)",
   "active_alert": null,
   "weather": {
     "temperature": 2.4,
@@ -104,7 +104,7 @@
   "marine": {
     "water_temp": 12.0,
     "wave_height_m": 0.48,
-    "wave_period_s": 5.5,
+    "wave_period_s": 5.4,
     "wave_points": "2 балла (Умеренное)",
     "port_status": "Открыт для захода",
     "ships_on_roadstead": 16
