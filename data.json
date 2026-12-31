@@ -1,12 +1,12 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2026-12-31T19:30:53.030860+03:00",
-  "updated_at_human": "31.12.2026 в 19:30:53 (МСК)",
+  "updated_at_iso": "2026-12-31T20:01:03.330954+03:00",
+  "updated_at_human": "31.12.2026 в 20:01:03 (МСК)",
   "active_alert": null,
   "weather": {
-    "temperature": 3.6,
-    "apparent_temperature": 0.5,
+    "temperature": 3.3,
+    "apparent_temperature": 0.1,
     "humidity": 82,
     "pressure_hpa": 1026,
     "wind_speed": 2.1,
@@ -461,11 +461,11 @@
       "lon": 37.83,
       "title": "Сухумское шоссе (Шесхарис)",
       "category": "traffic",
-      "status": "Плотный трафик (6 баллов)",
-      "status_code": "warning",
+      "status": "Движение свободное",
+      "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Очередь грузового транспорта на терминалы Шесхарис и причалы НМТП. Движение в сторону Кабардинки замедлено.",
+      "desc": "Сухумское шоссе свободно. Подъезды к грузовым терминалам порта и цемзаводам без заторов.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
     {
