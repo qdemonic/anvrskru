@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2027-01-01T17:00:53.168435+03:00",
-  "updated_at_human": "01.01.2027 в 17:00:53 (МСК)",
+  "updated_at_iso": "2027-01-01T17:30:46.120873+03:00",
+  "updated_at_human": "01.01.2027 в 17:30:46 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -12,13 +12,13 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 8.9,
+    "temperature": 8.8,
     "apparent_temperature": 5.1,
-    "humidity": 74,
+    "humidity": 76,
     "pressure_hpa": 1019,
     "wind_speed": 4.8,
-    "wind_gusts": 9.8,
-    "wind_direction": 150,
+    "wind_gusts": 9.5,
+    "wind_direction": 149,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 11.9,
-    "wave_height_m": 0.84,
+    "wave_height_m": 0.86,
     "wave_period_s": 4.2,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
@@ -381,7 +381,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.9°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.9 м (3 балла (Заметное))",
       "desc": "Популярный галечный пляж на косе Алексино у выхода из бухты. Ветер Ю / ЮЗ («Моряк») 4.8 м/с. Спасательный пост дежурит.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -394,7 +394,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.9°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.9 м (3 балла (Заметное))",
       "desc": "Открытая акватория у входа в Цемесскую бухту. Проморан между лагуной и морем под наблюдением городских служб.",
       "source_url": "https://t.me/mcu_nvrsk"
     },
@@ -407,7 +407,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.9°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.9 м (3 балла (Заметное))",
       "desc": "Набережная адмирала Серебрякова. Работают городские веб-камеры, причал пассажирских катеров.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -420,7 +420,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.9°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.9 м (3 балла (Заметное))",
       "desc": "Западная часть бухты, частично защищенная горой Колдун от прямых шквалов норд-оста.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -433,7 +433,7 @@
       "status": "Умеренное волнение",
       "status_code": "warning",
       "temp_water": "+11.9°C",
-      "waves": "0.8 м (3 балла (Заметное))",
+      "waves": "0.9 м (3 балла (Заметное))",
       "desc": "Открытое Черное море за пределами Цемесской бухты. Чистая вода, температура +11.9°C.",
       "source_url": "https://admnvrsk.ru"
     },
@@ -486,7 +486,7 @@
       "status_code": "ok",
       "temp_water": null,
       "waves": null,
-      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (9.8 м/с), покрытие сухое.",
+      "desc": "Трасса А-146 Новороссийск — Краснодар открыта, порывы ветра спокойные (9.5 м/с), покрытие сухое.",
       "source_url": "https://admnvrsk.ru"
     },
     {
