@@ -1,8 +1,8 @@
 {
   "portal_name": "Актуальный Новороссийск",
   "domain": "anvrsk.ru",
-  "updated_at_iso": "2027-01-02T15:30:47.463976+03:00",
-  "updated_at_human": "02.01.2027 в 15:30:47 (МСК)",
+  "updated_at_iso": "2027-01-02T16:00:54.998712+03:00",
+  "updated_at_human": "02.01.2027 в 16:00:54 (МСК)",
   "active_alert": {
     "is_active": true,
     "type": "emergency",
@@ -18,7 +18,7 @@
     "pressure_hpa": 1016,
     "wind_speed": 6.6,
     "wind_gusts": 13.1,
-    "wind_direction": 157,
+    "wind_direction": 158,
     "wind_direction_name": "Ю / ЮЗ («Моряк»)",
     "bora_risk": "Штиль / влажный",
     "hourly": [
@@ -110,7 +110,7 @@
   },
   "marine": {
     "water_temp": 11.8,
-    "wave_height_m": 1.1,
+    "wave_height_m": 1.12,
     "wave_period_s": 4.5,
     "wave_points": "3 балла (Заметное)",
     "port_status": "Открыт для захода",
